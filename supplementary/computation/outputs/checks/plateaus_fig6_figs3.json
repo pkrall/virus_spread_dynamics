@@ -1,0 +1,149 @@
+[
+ {
+  "label": "Fig. 6: consecutive steps at or above 95% of the maximum",
+  "computed": 21,
+  "expected": 21,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: interpolated band length",
+  "computed": 20.96,
+  "expected": 20.96,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: minimum (% of maximum)",
+  "computed": 46.0,
+  "expected": 46,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: steps from the band to the minimum",
+  "computed": 14,
+  "expected": 14,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: second local maximum (% of maximum)",
+  "computed": 64.0,
+  "expected": 64,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: steps from the minimum to the second maximum",
+  "computed": 26,
+  "expected": 26,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: from 11 steps after the second maximum, lowest value (%)",
+  "computed": 58.07162363246519,
+  "expected": "[57.5, 61.5]",
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: from 11 steps after the second maximum, highest value (%)",
+  "computed": 60.950805505709575,
+  "expected": "[57.5, 61.5]",
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. 6: limit (% of maximum)",
+  "computed": 59.7,
+  "expected": 59.7,
+  "ok": true,
+  "source": "Numerical illustration (plateauing) after Lemma A.6.1; Fig. 6"
+ },
+ {
+  "label": "Fig. S3: steps of Y at or above 95% of its maximum",
+  "computed": 17,
+  "expected": 17,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: X at the start of the window (% of endemic level)",
+  "computed": 47.0,
+  "expected": 47,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: X at the end of the window (% of endemic level)",
+  "computed": 13.0,
+  "expected": 13,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: steps after the window until X < 1%",
+  "computed": 17,
+  "expected": 17,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: Y minimum after the window (% of maximum)",
+  "computed": 56.0,
+  "expected": 56,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: steps from the window to the Y minimum",
+  "computed": 26,
+  "expected": 26,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: Y rebound (% of maximum)",
+  "computed": 76.0,
+  "expected": 76,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Fig. S3: Y limit (% of maximum)",
+  "computed": 70.0,
+  "expected": 70,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Scenario 2: overshoot of Y over its endemic level below 1% (0.509%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Scenario 3: overshoot of Y over its endemic level below 1% (0.118%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Scenario 4: overshoot of Y over its endemic level below 1% (0.000%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ },
+ {
+  "label": "Scenario 5: overshoot of Y over its endemic level below 1% (0.000%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical illustration (plateau during strain replacement); Online Resource 1, Fig. S3"
+ }
+]

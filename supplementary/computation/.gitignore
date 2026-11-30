@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+data/ecdc_variants.csv

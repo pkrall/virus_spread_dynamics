@@ -1,0 +1,492 @@
+[
+ {
+  "label": "S3 scen 1 ratio 1.5 p_N,X*",
+  "computed": 0.0071,
+  "expected": 0.0071,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 1.5 p_N,Y*",
+  "computed": 0.0132,
+  "expected": 0.0132,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 1.5 1->95%",
+  "computed": 105,
+  "expected": 105,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 1.5 down 1%",
+  "computed": 137,
+  "expected": 137,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 1.5 max",
+  "computed": 0.0183,
+  "expected": 0.0183,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 1.5 min",
+  "computed": 0.0117,
+  "expected": 0.0117,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 p_N,X*",
+  "computed": 0.0071,
+  "expected": 0.0071,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 p_N,Y*",
+  "computed": 0.0163,
+  "expected": 0.0163,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 1->95%",
+  "computed": 60,
+  "expected": 60,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 down 1%",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 max",
+  "computed": 0.032,
+  "expected": 0.032,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 1 ratio 2.0 min",
+  "computed": 0.0119,
+  "expected": 0.0119,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 p_N,X*",
+  "computed": 0.0248,
+  "expected": 0.0248,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 p_N,Y*",
+  "computed": 0.0284,
+  "expected": 0.0284,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 1->95%",
+  "computed": 103,
+  "expected": 103,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 down 1%",
+  "computed": 144,
+  "expected": 144,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 max",
+  "computed": 0.0293,
+  "expected": 0.0293,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 1.5 min",
+  "computed": 0.0284,
+  "expected": 0.0284,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 p_N,X*",
+  "computed": 0.0248,
+  "expected": 0.0248,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 p_N,Y*",
+  "computed": 0.0302,
+  "expected": 0.0302,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 1->95%",
+  "computed": 61,
+  "expected": 61,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 down 1%",
+  "computed": 85,
+  "expected": 85,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 max",
+  "computed": 0.0345,
+  "expected": 0.0345,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 2 ratio 2.0 min",
+  "computed": 0.0298,
+  "expected": 0.0298,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 p_N,X*",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 p_N,Y*",
+  "computed": 0.0296,
+  "expected": 0.0296,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 1->95%",
+  "computed": 102,
+  "expected": 102,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 down 1%",
+  "computed": 144,
+  "expected": 144,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 max",
+  "computed": 0.0303,
+  "expected": 0.0303,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 1.5 min",
+  "computed": 0.0296,
+  "expected": 0.0296,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 p_N,X*",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 p_N,Y*",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 1->95%",
+  "computed": 61,
+  "expected": 61,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 down 1%",
+  "computed": 85,
+  "expected": 85,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 max",
+  "computed": 0.0345,
+  "expected": 0.0345,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 3 ratio 2.0 min",
+  "computed": 0.031,
+  "expected": 0.031,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 p_N,X*",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 p_N,Y*",
+  "computed": 0.0326,
+  "expected": 0.0326,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 1->95%",
+  "computed": 103,
+  "expected": 103,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 down 1%",
+  "computed": 146,
+  "expected": 146,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 max",
+  "computed": 0.0328,
+  "expected": 0.0328,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 1.5 min",
+  "computed": 0.0326,
+  "expected": 0.0326,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 p_N,X*",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 p_N,Y*",
+  "computed": 0.0333,
+  "expected": 0.0333,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 1->95%",
+  "computed": 62,
+  "expected": 62,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 down 1%",
+  "computed": 85,
+  "expected": 85,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 max",
+  "computed": 0.0347,
+  "expected": 0.0347,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 4 ratio 2.0 min",
+  "computed": 0.0333,
+  "expected": 0.0333,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 p_N,X*",
+  "computed": 0.0183,
+  "expected": 0.0183,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 p_N,Y*",
+  "computed": 0.0189,
+  "expected": 0.0189,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 1->95%",
+  "computed": 130,
+  "expected": 130,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 down 1%",
+  "computed": 190,
+  "expected": 190,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 max",
+  "computed": 0.0191,
+  "expected": 0.0191,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 1.5 min",
+  "computed": 0.0189,
+  "expected": 0.0189,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 p_N,X*",
+  "computed": 0.0183,
+  "expected": 0.0183,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 p_N,Y*",
+  "computed": 0.0192,
+  "expected": 0.0192,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 1->95%",
+  "computed": 76,
+  "expected": 76,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 down 1%",
+  "computed": 111,
+  "expected": 111,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 max",
+  "computed": 0.0202,
+  "expected": 0.0202,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "S3 scen 5 ratio 2.0 min",
+  "computed": 0.0192,
+  "expected": 0.0192,
+  "ok": true,
+  "source": "Online Resource 1, Table S3"
+ },
+ {
+  "label": "Totals never fall more than 0.19% below p_N,X*",
+  "computed": 0.19,
+  "expected": 0.19,
+  "ok": true,
+  "source": "Remark after Corollary A.4.1; Table S3 notes"
+ },
+ {
+  "label": "Largest dip in scenario 4",
+  "computed": 4,
+  "expected": 4,
+  "ok": true,
+  "source": "Table S3 notes"
+ },
+ {
+  "label": "Totals end at least at 1.04 x p_N,X*",
+  "computed": 1.04,
+  "expected": 1.04,
+  "ok": true,
+  "source": "Remark after Corollary A.4.1"
+ },
+ {
+  "label": "Totals end at most at 2.27 x p_N,X*",
+  "computed": 2.27,
+  "expected": 2.27,
+  "ok": true,
+  "source": "Remark after Corollary A.4.1"
+ },
+ {
+  "label": "Scenarios 4, 5, ratio 1.5: lowest total (% below)",
+  "computed": 0.2,
+  "expected": 0.2,
+  "ok": true,
+  "source": "Remark after Corollary A.4.1"
+ },
+ {
+  "label": "Scenarios 4, 5, ratio 1.5: highest total (% above)",
+  "computed": 5.6,
+  "expected": 5.6,
+  "ok": true,
+  "source": "Remark after Corollary A.4.1"
+ },
+ {
+  "label": "X falls to 1% within at least 82 steps",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Fig. 3 caption"
+ },
+ {
+  "label": "X falls to 1% within at most 190 steps",
+  "computed": 190,
+  "expected": 190,
+  "ok": true,
+  "source": "Fig. 3 caption"
+ },
+ {
+  "label": "Rate bound (tau_X/tau_Y)^(1/L)",
+  "computed": 0.906,
+  "expected": 0.906,
+  "ok": true,
+  "source": "Remark (rate of elimination)"
+ },
+ {
+  "label": "Growth factor of p_N,X converges to",
+  "computed": 0.883,
+  "expected": 0.883,
+  "ok": true,
+  "source": "Remark (rate of elimination)"
+ }
+]

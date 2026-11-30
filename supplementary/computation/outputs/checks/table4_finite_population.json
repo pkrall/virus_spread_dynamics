@@ -1,0 +1,548 @@
+[
+ {
+  "label": "Table 4 r=0 (model) CSCP_x1 column 1",
+  "computed": 151,
+  "expected": 151,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x1 column 2",
+  "computed": 299,
+  "expected": 299,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x1 column 3",
+  "computed": 239,
+  "expected": 239,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x2 column 1",
+  "computed": 102,
+  "expected": 102,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x2 column 2",
+  "computed": 185,
+  "expected": 185,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x2 column 3",
+  "computed": 128,
+  "expected": 128,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x3 column 1",
+  "computed": 111,
+  "expected": 111,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x3 column 2",
+  "computed": 209,
+  "expected": 209,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=0 (model) CSCP_x3 column 3",
+  "computed": 151,
+  "expected": 151,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x1 column 1",
+  "computed": 150,
+  "expected": 150,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x1 column 2",
+  "computed": 298,
+  "expected": 298,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x1 column 3",
+  "computed": 238,
+  "expected": 238,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x2 column 1",
+  "computed": 102,
+  "expected": 102,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x2 column 2",
+  "computed": 185,
+  "expected": 185,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x2 column 3",
+  "computed": 128,
+  "expected": 128,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x3 column 1",
+  "computed": 111,
+  "expected": 111,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x3 column 2",
+  "computed": 208,
+  "expected": 208,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-5 CSCP_x3 column 3",
+  "computed": 151,
+  "expected": 151,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x1 column 1",
+  "computed": 149,
+  "expected": 149,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x1 column 2",
+  "computed": 291,
+  "expected": 291,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x1 column 3",
+  "computed": 233,
+  "expected": 233,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x2 column 1",
+  "computed": 102,
+  "expected": 102,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x2 column 2",
+  "computed": 184,
+  "expected": 184,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x2 column 3",
+  "computed": 128,
+  "expected": 128,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x3 column 1",
+  "computed": 111,
+  "expected": 111,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x3 column 2",
+  "computed": 206,
+  "expected": 206,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=2e-4 CSCP_x3 column 3",
+  "computed": 150,
+  "expected": 150,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x1 column 1",
+  "computed": 141,
+  "expected": 141,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x1 column 2",
+  "computed": 267,
+  "expected": 267,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x1 column 3",
+  "computed": 229,
+  "expected": 229,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x2 column 1",
+  "computed": 100,
+  "expected": 100,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x2 column 2",
+  "computed": 179,
+  "expected": 179,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x2 column 3",
+  "computed": 131,
+  "expected": 131,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x3 column 1",
+  "computed": 109,
+  "expected": 109,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x3 column 2",
+  "computed": 198,
+  "expected": 198,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1e-3 CSCP_x3 column 3",
+  "computed": 152,
+  "expected": 152,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x1 column 1",
+  "computed": 110,
+  "expected": 110,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x1 column 2",
+  "computed": 171,
+  "expected": 171,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x1 column 3",
+  "computed": null,
+  "expected": null,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x2 column 1",
+  "computed": 100,
+  "expected": 100,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x2 column 2",
+  "computed": 176,
+  "expected": 176,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x2 column 3",
+  "computed": 140,
+  "expected": 140,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x3 column 1",
+  "computed": 106,
+  "expected": 106,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x3 column 2",
+  "computed": 189,
+  "expected": 189,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "Table 4 r=1/(100n) CSCP_x3 column 3",
+  "computed": null,
+  "expected": null,
+  "ok": true,
+  "source": "Table 4"
+ },
+ {
+  "label": "r=2e-5 CSCP_x1: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x2: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x3: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x1: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x2: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x3: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: I_X at step 400 relative to X-only level (%)",
+  "computed": 91,
+  "expected": "[91, 93]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: non-susceptible fraction at step 1100 (%)",
+  "computed": 5.0,
+  "expected": "[5.0, 5.4]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: I_X at step 400 relative to X-only level (%)",
+  "computed": 93,
+  "expected": "[91, 93]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: non-susceptible fraction at step 1100 (%)",
+  "computed": 5.4,
+  "expected": "[5.0, 5.4]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: I_X at step 400 relative to X-only level (%)",
+  "computed": 93,
+  "expected": "[91, 93]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: non-susceptible fraction at step 1100 (%)",
+  "computed": 5.3,
+  "expected": "[5.0, 5.4]",
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "100 clusters per unit individual, CSCP_x1: non-susceptible (%)",
+  "computed": 31.0,
+  "expected": 31,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "100 clusters per unit individual, CSCP_x2: non-susceptible (%)",
+  "computed": 7.0,
+  "expected": 7,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "100 clusters per unit individual, CSCP_x3: non-susceptible (%)",
+  "computed": 10.0,
+  "expected": 10,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: unit exposures of X fall to 1% of their previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-4 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ }
+]

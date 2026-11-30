@@ -1,0 +1,222 @@
+[
+ {
+  "label": "Example: m_max",
+  "computed": 0.1043081,
+  "expected": 0.1043081,
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "Example: p_N*(m_max)",
+  "computed": 0.0309653,
+  "expected": 0.0309653,
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "Example: 1 - m_max is the root of the quintic in (0.5, 1) (|diff| = 2.6e-10)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "Quintic mod 3: irreducible",
+  "computed": [
+   5
+  ],
+  "expected": [
+   5
+  ],
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "Quintic mod 11: factor degrees",
+  "computed": [
+   2,
+   3
+  ],
+  "expected": [
+   2,
+   3
+  ],
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "Quintic squarefree mod 11",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(d)"
+ },
+ {
+  "label": "K = 1 closed form at m = 0.02",
+  "computed": 0.009456993723,
+  "expected": 0.009456993722539053,
+  "ok": true,
+  "source": "proof of Lemma A.1.1"
+ },
+ {
+  "label": "K = 1 closed form at m = 0.05",
+  "computed": 0.021151126046,
+  "expected": 0.021151126045962643,
+  "ok": true,
+  "source": "proof of Lemma A.1.1"
+ },
+ {
+  "label": "K = 1 closed form at m = 0.1",
+  "computed": 0.030892274124,
+  "expected": 0.03089227412380976,
+  "ok": true,
+  "source": "proof of Lemma A.1.1"
+ },
+ {
+  "label": "K = 1 closed form at m = 0.15",
+  "computed": 0.021144706445,
+  "expected": 0.021144706445409236,
+  "ok": true,
+  "source": "proof of Lemma A.1.1"
+ },
+ {
+  "label": "Scenario 1: p_N* unimodal on a grid of (0, m_dagger)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 1: 0 < p_N* < m on the grid",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 1: m_dagger decreases when D_E increases",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 1: m = 0.025 lies below m_dagger",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 2: p_N* unimodal on a grid of (0, m_dagger)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 2: 0 < p_N* < m on the grid",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 2: m_dagger decreases when D_E increases",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 2: m = 0.035 lies below m_dagger",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 3: p_N* unimodal on a grid of (0, m_dagger)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 3: 0 < p_N* < m on the grid",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 3: m_dagger decreases when D_E increases",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 3: m = 0.035 lies below m_dagger",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 4: p_N* unimodal on a grid of (0, m_dagger)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 4: 0 < p_N* < m on the grid",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 4: m_dagger decreases when D_E increases",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 4: m = 0.035 lies below m_dagger",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 5: p_N* unimodal on a grid of (0, m_dagger)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 5: 0 < p_N* < m on the grid",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(c)"
+ },
+ {
+  "label": "Scenario 5: m_dagger decreases when D_E increases",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ },
+ {
+  "label": "Scenario 5: m = 0.02 lies below m_dagger",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Lemma A.1.1(b)"
+ }
+]

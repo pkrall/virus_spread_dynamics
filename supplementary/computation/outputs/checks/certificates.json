@@ -1,0 +1,394 @@
+[
+ {
+  "label": "Scenario 1: ||DF^78|| bound 0.907197633185 <= 0.9072 < 1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 1: entry step",
+  "computed": 588,
+  "expected": 588,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 1: p_N max at step 117 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 1: p_N min_l at step 190 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 1: p_N max2 at step 271 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 2: ||DF^27|| bound 0.886862237966 <= 0.8869 < 1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 2: entry step",
+  "computed": 229,
+  "expected": 229,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 2: p_N max at step 37 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 2: p_N min_l at step 61 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 2: p_N max2 at step 90 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: ||DF^24|| bound 0.846151839477 <= 0.846151839477 < 1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: entry step",
+  "computed": 203,
+  "expected": 203,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: p_N max at step 32 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: p_N min_l at step 53 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: p_N max2 at step 79 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: H(0.02664168989885590) > 3.5299e-18",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: H(0.02664168989885591) < -2.4611e-17",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: ||X_203 - X*|| <= 3.0640403924e-5",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: enclosure of p_N(32) inside the published [0.09321115, 0.09321118]",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: enclosure of p_N(53) inside the published [0.01642654, 0.01642660]",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: enclosure of p_N(79) inside the published [0.03122697, 0.03122701]",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 3: enclosure of p_N(103) inside the published [0.02516950, 0.02516951]",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 4: ||DF^15|| bound 0.895565220429 <= 0.8956 < 1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 4: entry step",
+  "computed": 123,
+  "expected": 123,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 4: p_N max at step 22 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 4: p_N min_l at step 34 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 4: p_N max2 at step 54 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 5: ||DF^21|| bound 0.891646155798 <= 0.8917 < 1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 5: entry step",
+  "computed": 154,
+  "expected": 154,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 5: p_N max at step 26 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 5: p_N min_l at step 41 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Scenario 5: p_N max2 at step 66 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 5: entry step",
+  "computed": 92,
+  "expected": 92,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 5: first extremum (max) at step 8 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 5: second extremum (min) at step 23 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 5: third extremum (max) at step 40 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 10: entry step",
+  "computed": 95,
+  "expected": 95,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 10: first extremum (max) at step 10 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 10: second extremum (min) at step 25 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 10: third extremum (max) at step 43 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 20: entry step",
+  "computed": 99,
+  "expected": 99,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 20: first extremum (max) at step 14 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 20: second extremum (min) at step 32 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S1 ramp 20: third extremum (max) at step 48 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 5: entry step",
+  "computed": 161,
+  "expected": 161,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 5: first extremum (min) at step 11 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 5: second extremum (max) at step 37 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 5: third extremum (min) at step 61 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 10: entry step",
+  "computed": 163,
+  "expected": 163,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 10: first extremum (min) at step 15 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 10: second extremum (max) at step 40 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 10: third extremum (min) at step 64 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 20: entry step",
+  "computed": 148,
+  "expected": 148,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 20: first extremum (min) at step 20 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 20: second extremum (max) at step 48 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table S2 ramp 20: third extremum (min) at step 72 certified",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ }
+]

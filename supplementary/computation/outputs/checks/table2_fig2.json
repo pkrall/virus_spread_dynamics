@@ -1,0 +1,177 @@
+[
+ {
+  "label": "Table 2 scenario 1 p_N*",
+  "computed": 0.0071,
+  "expected": 0.0071,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 1 max",
+  "computed": 0.0127,
+  "expected": 0.0127,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 1 min_l",
+  "computed": 0.0058,
+  "expected": 0.0058,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 1 max2",
+  "computed": 0.0076,
+  "expected": 0.0076,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Fig. 2 caption: scenario 1 later minimum step",
+  "computed": 190,
+  "expected": 190,
+  "ok": true,
+  "source": "Fig. 2"
+ },
+ {
+  "label": "Fig. 2 caption: scenario 1 later maximum step",
+  "computed": 271,
+  "expected": 271,
+  "ok": true,
+  "source": "Fig. 2"
+ },
+ {
+  "label": "Table 2 scenario 2 p_N*",
+  "computed": 0.0248,
+  "expected": 0.0248,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 2 max",
+  "computed": 0.0786,
+  "expected": 0.0786,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 2 min_l",
+  "computed": 0.0155,
+  "expected": 0.0155,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 2 max2",
+  "computed": 0.029,
+  "expected": 0.029,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 3 p_N*",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 3 max",
+  "computed": 0.0932,
+  "expected": 0.0932,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 3 min_l",
+  "computed": 0.0164,
+  "expected": 0.0164,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 3 max2",
+  "computed": 0.0312,
+  "expected": 0.0312,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "B.1.3 scenario 3 maximum step",
+  "computed": 32,
+  "expected": 32,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "B.1.3 scenario 3 minimum step",
+  "computed": 53,
+  "expected": 53,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "B.1.3 scenario 3 second maximum step",
+  "computed": 79,
+  "expected": 79,
+  "ok": true,
+  "source": "Appendix B.1.3"
+ },
+ {
+  "label": "Table 2 scenario 4 p_N*",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 4 max",
+  "computed": 0.1473,
+  "expected": 0.1473,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 4 min_l",
+  "computed": 0.0216,
+  "expected": 0.0216,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 4 max2",
+  "computed": 0.0347,
+  "expected": 0.0347,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 5 p_N*",
+  "computed": 0.0183,
+  "expected": 0.0183,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 5 max",
+  "computed": 0.1288,
+  "expected": 0.1288,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 5 min_l",
+  "computed": 0.0112,
+  "expected": 0.0112,
+  "ok": true,
+  "source": "Table 2"
+ },
+ {
+  "label": "Table 2 scenario 5 max2",
+  "computed": 0.0212,
+  "expected": 0.0212,
+  "ok": true,
+  "source": "Table 2"
+ }
+]

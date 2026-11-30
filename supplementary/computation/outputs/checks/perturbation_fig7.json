@@ -1,0 +1,142 @@
+[
+ {
+  "label": "CSCP_x1: baseline intensity",
+  "computed": 0.25,
+  "expected": 0.25,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x1: perturbed cluster-level reproduction number",
+  "computed": 1.125,
+  "expected": 1.125,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x1: peak",
+  "computed": 0.5281,
+  "expected": 0.5281,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x1: peak / baseline",
+  "computed": 2.11,
+  "expected": 2.11,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x1: excess at step 250",
+  "computed": 0.1282,
+  "expected": 0.1282,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x1: post-intervention steps until within 1% for good",
+  "computed": 237,
+  "expected": 237,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: baseline intensity",
+  "computed": 0.25,
+  "expected": 0.25,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: perturbed cluster-level reproduction number",
+  "computed": 1.028,
+  "expected": 1.028,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: perturbed in-cluster cascade size",
+  "computed": 5.484,
+  "expected": 5.484,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: peak",
+  "computed": 0.5205,
+  "expected": 0.5205,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: peak / baseline",
+  "computed": 2.08,
+  "expected": 2.08,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: excess at step 250",
+  "computed": 0.059,
+  "expected": 0.059,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x2: post-intervention steps until within 1% for good",
+  "computed": 115,
+  "expected": 115,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: baseline intensity",
+  "computed": 0.25,
+  "expected": 0.25,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: perturbed cluster-level reproduction number",
+  "computed": 1.135,
+  "expected": 1.135,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: perturbed in-cluster cascade size",
+  "computed": 3.89,
+  "expected": 3.89,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: peak",
+  "computed": 0.5448,
+  "expected": 0.5448,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: peak / baseline",
+  "computed": 2.18,
+  "expected": 2.18,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: excess at step 250",
+  "computed": 0.0831,
+  "expected": 0.0831,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ },
+ {
+  "label": "CSCP_x3: post-intervention steps until within 1% for good",
+  "computed": 143,
+  "expected": 143,
+  "ok": true,
+  "source": "Numerical illustration (fading out of perturbations) after Corollary A.7.2; Fig. 7"
+ }
+]

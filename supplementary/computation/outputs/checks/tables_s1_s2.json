@@ -1,0 +1,296 @@
+[
+ {
+  "label": "Table S1, ramp 5, column 2",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 3",
+  "computed": 0.0458,
+  "expected": 0.0458,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 4",
+  "computed": 8,
+  "expected": 8,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 5",
+  "computed": 0.0278,
+  "expected": 0.0278,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 6",
+  "computed": 23,
+  "expected": 23,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 7",
+  "computed": 0.0321,
+  "expected": 0.0321,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 5, column 8",
+  "computed": 40,
+  "expected": 40,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 2",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 3",
+  "computed": 0.0455,
+  "expected": 0.0455,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 4",
+  "computed": 10,
+  "expected": 10,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 5",
+  "computed": 0.0281,
+  "expected": 0.0281,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 6",
+  "computed": 25,
+  "expected": 25,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 7",
+  "computed": 0.0321,
+  "expected": 0.0321,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 10, column 8",
+  "computed": 43,
+  "expected": 43,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 2",
+  "computed": 0.0311,
+  "expected": 0.0311,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 3",
+  "computed": 0.0397,
+  "expected": 0.0397,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 4",
+  "computed": 14,
+  "expected": 14,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 5",
+  "computed": 0.0291,
+  "expected": 0.0291,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 6",
+  "computed": 32,
+  "expected": 32,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 7",
+  "computed": 0.0317,
+  "expected": 0.0317,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S1, ramp 20, column 8",
+  "computed": 48,
+  "expected": 48,
+  "ok": true,
+  "source": "Online Resource 1, Table S1"
+ },
+ {
+  "label": "Table S2, ramp 5, column 2",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 3",
+  "computed": 0.0171,
+  "expected": 0.0171,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 4",
+  "computed": 11,
+  "expected": 11,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 5",
+  "computed": 0.0307,
+  "expected": 0.0307,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 6",
+  "computed": 37,
+  "expected": 37,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 7",
+  "computed": 0.0253,
+  "expected": 0.0253,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 5, column 8",
+  "computed": 61,
+  "expected": 61,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 2",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 3",
+  "computed": 0.0178,
+  "expected": 0.0178,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 4",
+  "computed": 15,
+  "expected": 15,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 5",
+  "computed": 0.0304,
+  "expected": 0.0304,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 6",
+  "computed": 40,
+  "expected": 40,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 7",
+  "computed": 0.0254,
+  "expected": 0.0254,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 10, column 8",
+  "computed": 64,
+  "expected": 64,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 2",
+  "computed": 0.0266,
+  "expected": 0.0266,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 3",
+  "computed": 0.0197,
+  "expected": 0.0197,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 4",
+  "computed": 20,
+  "expected": 20,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 5",
+  "computed": 0.0294,
+  "expected": 0.0294,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 6",
+  "computed": 48,
+  "expected": 48,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 7",
+  "computed": 0.0257,
+  "expected": 0.0257,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ },
+ {
+  "label": "Table S2, ramp 20, column 8",
+  "computed": 72,
+  "expected": 72,
+  "ok": true,
+  "source": "Online Resource 1, Table S2"
+ }
+]

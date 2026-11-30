@@ -1,0 +1,107 @@
+[
+ {
+  "label": "CSCP_x1: expected total cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x1: kernel sums to the cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x1: cluster-level reproduction number",
+  "computed": 0.9,
+  "expected": 0.9,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x1: rho",
+  "computed": 0.225,
+  "expected": 0.225,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x2: expected total cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x2: kernel sums to the cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x2: cluster-level reproduction number",
+  "computed": 0.6,
+  "expected": 0.6,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x2: in-cluster probability (10 significant digits)",
+  "computed": 0.06094531916,
+  "expected": 0.06094531916,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x2: rho",
+  "computed": 0.0375,
+  "expected": 0.0375,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "Section 2 example: clusters per cascade 1/(1 - R_c)",
+  "computed": 2.5,
+  "expected": 2.5,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x3: expected total cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x3: kernel sums to the cascade size",
+  "computed": 10.0,
+  "expected": 10.0,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x3: cluster-level reproduction number",
+  "computed": 0.7,
+  "expected": 0.7,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x3: in-cluster probability (10 significant digits)",
+  "computed": 0.08131295535,
+  "expected": 0.08131295535,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ },
+ {
+  "label": "CSCP_x3: rho",
+  "computed": 0.0583,
+  "expected": 0.0583,
+  "ok": true,
+  "source": "Section 3.3 and the example of Section 2"
+ }
+]
