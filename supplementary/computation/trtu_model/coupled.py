@@ -8,7 +8,20 @@ Order of computation at step t:
   1. p_I,V(t) from the unit's history  ->  kappa_V(t)
   2. cluster abundances at step t (seeds at t, in-cluster transitions from t-1)
      -> I_V(t), and, in the variant, a_V(t), z(t), u(t)
-  3. exposures of the unit at step t and its update to t+1 (with arrivals a_V(t), z(t)).
+  3. exposures of the unit at step t and its update to t+1, with the immune fraction
+     zeta(t) = z(t) / (1 - a_X(t) - a_Y(t)) among the arrivals.
+
+Finite-population variant (Section 3.2), r = N_U / N_C:
+  (i)   departures: D(t) grows by m (1 - p_S + p_Ntilde_X + p_Ntilde_Y) per update;
+        account='conserving' also subtracts m zeta(t) (Online Resource 1, Section S1.4);
+  (ii)  arrivals are drawn from the members who are neither exposed nor infectious:
+        immune with probability zeta(t), else susceptible.  arrivals='admit_infected'
+        gives the alternative rule of Online Resource 1, Section S1.5 (exposed or
+        infectious with probability a_V(t), immune with probability z(t));
+  (iii) a seeding lands on an unaffected cluster with probability 1 - u(t-1); the new
+        clusters are capped by min{1, M/J(t)}, M = N_U/(rn) clusters, J(t) seedings;
+  (iv)  waning at rate w: a cluster seeded at step s counts in u(t) and in z(t) with
+        the weight min{1, (1 - w)^(t - s - H)}, H = nL; D is multiplied by 1 - w.
 
 With r = 0 the variant is the model.
 """
@@ -31,9 +44,9 @@ class CoupledSetup:
     seed_Y: Optional[int] = 50  # step at which Y is seeded (None: never)
     T: int = 1000
     r: float = 0.0              # N_U / N_C (finite-population variant); 0 = model
-    # variant only: exposed or infectious arrivals a_V(t) (Section 3.2 (ii)); False sets
-    # a_V = 0 (remark on the scale of the approximation: effect of infected arrivals)
-    infected_arrivals: bool = True
+    w: float = 0.0              # waning rate, Section 3.2(iv)
+    arrivals: str = 'section_3_2'   # or 'admit_infected' (Online Resource 1, Section S1.5)
+    account: str = 'section_3_2'    # or 'conserving' (Online Resource 1, Section S1.4)
     # optional perturbation of the CSCP parameters: f(t) -> (rho_bar, rho)
     cscp_params_at: Optional[Callable] = None
     # optional return seeding into the unit (remark on re-importation):
@@ -73,6 +86,15 @@ def run(setup: CoupledSetup):
         raise ValueError(setup.start)
 
     r, n = setup.r, cp.n
+    H = n * (up.DE + up.DI)
+    waning = setup.w > 0 and r > 0
+    if waning and setup.cscp_params_at is not None:
+        raise ValueError('waning is implemented for constant CSCP parameters')
+    Rfinal = None
+    if waning:
+        # expected removed members of a cluster seeded c steps ago (in-cluster chain)
+        Rfinal = [float(d @ ch.R) for d in cs.dists]
+    cohorts = []     # newly seeded clusters (both strains) per step, for waning
     u_aff = 0.0      # affected fraction of clusters u(t-1)
     D = 0.0          # departed non-susceptibles per individual in the units
     rows = []
@@ -89,16 +111,25 @@ def run(setup: CoupledSetup):
             newX = newY = 0.0
         else:
             accept = 1.0 - u_aff
+            J = kX + rho * abX.infectious() + kY + rho * abY.infectious()
+            if r > 0 and r * n * J > 1.0:   # cap min{1, M/J(t)}, Section 3.2(iii)
+                accept /= r * n * J
             newX = abX.step(kX, rb, rho, accept)
             newY = abY.step(kY, rb, rho, accept)
-        u_aff = u_aff + r * n * (newX + newY)
-        IX, IY = abX.new_exposures(), abY.new_exposures()
-        if setup.infected_arrivals:
-            aX = r * abX.exposed_or_infectious()
-            aY = r * abY.exposed_or_infectious()
+        if waning:
+            cohorts.append(newX + newY)
+            ages = range(len(cohorts) - 1, -1, -1)
+            wts = [min(1.0, (1.0 - setup.w) ** (a - H)) for a in ages]
+            u_aff = r * n * sum(c * wt for c, wt in zip(cohorts, wts))
+            rem = sum(c * wt * Rfinal[min(a, len(Rfinal) - 1)]
+                      for c, wt, a in zip(cohorts, wts, ages))
         else:
-            aX = aY = 0.0
-        z = r * (abX.removed() + abY.removed()) + r * D
+            u_aff = u_aff + r * n * (newX + newY)
+            rem = abX.removed() + abY.removed()
+        IX, IY = abX.new_exposures(), abY.new_exposures()
+        aX = r * abX.exposed_or_infectious()
+        aY = r * abY.exposed_or_infectious()
+        z = r * rem + r * D
         sX = sY = 0.0
         if setup.start == 'naive' and setup.seed_X is not None and t == setup.seed_X:
             sX += SEED_FRACTION * up.m
@@ -108,10 +139,17 @@ def run(setup: CoupledSetup):
             eX, eY = setup.extra_sigma(t, I_prev)
             sX += eX
             sY += eY
-        o = unit.step(sigma_X=sX, sigma_Y=sY, a_X=aX, a_Y=aY, z=z)
-        D += up.m * (1.0 - o['pS'] + o['pNt_X'] + o['pNt_Y'])
+        if setup.arrivals == 'admit_infected':
+            zeta = z
+            o = unit.step(sigma_X=sX, sigma_Y=sY, a_X=aX, a_Y=aY, z=z)
+        else:
+            zeta = z / (1.0 - aX - aY) if r > 0 else 0.0
+            o = unit.step(sigma_X=sX, sigma_Y=sY, z=zeta)
+        D = D * (1.0 - setup.w) + up.m * (1.0 - o['pS'] + o['pNt_X'] + o['pNt_Y'])
+        if setup.account == 'conserving':
+            D -= up.m * zeta
         o.update(kappa_X=kX, kappa_Y=kY, I_X=IX, I_Y=IY, new_clusters_X=newX,
-                 new_clusters_Y=newY, a_X=aX, a_Y=aY, z=z, u=u_aff,
+                 new_clusters_Y=newY, a_X=aX, a_Y=aY, z=z, zeta=zeta, u=u_aff,
                  nonsusceptible=aX + aY + z, iX=abX.infectious(), iY=abY.infectious())
         rows.append(o)
         I_prev = {'X': IX, 'Y': IY}

@@ -1,4 +1,4 @@
-Remark on re-importation of the incumbent (scenario 1, tau_Y = 2 tau_X).
+Online Resource 1, Section S1.1: re-importation of the incumbent (scenario 1, tau_Y = 2 tau_X).
 
 | experiment | rate | floor / inflow | unit: steps to 1% | CSCP: steps to 1% | CSCP |
 |---|---|---|---|---|---|

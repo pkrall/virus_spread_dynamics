@@ -1,4 +1,4 @@
-"""Remark on re-importation of the incumbent (after Lemma A.1.4): two numerical
+"""Online Resource 1, Section S1.1: re-importation of the incumbent and return seeding; two numerical
 experiments outside the model.
 
 1. Scenario 1, tau_Y = 2 tau_X, started at the X-only fixed point; after the introduction
@@ -27,8 +27,8 @@ def main():
         t1 = decline_times(x, pN, 0)[0]
         lines.append(['import', eps, f'{floor:.4f}% of p_N,X*', t1, '', ''])
         ck.equal(f'eps={eps}: floor of X exposures generated in the unit (% of p_N,X*)', floor,
-                 floor_pub, len(str(floor_pub).split('.')[1]), 'Remark (re-importation)')
-        ck.equal(f'eps={eps}: steps until X falls to 1%', t1, t_pub, None, 'Remark (re-importation)')
+                 floor_pub, len(str(floor_pub).split('.')[1]), 'Online Resource 1, Section S1.1')
+        ck.equal(f'eps={eps}: steps until X falls to 1%', t1, t_pub, None, 'Online Resource 1, Section S1.1')
 
     pub_unit = {0.001: (83, 83), 0.01: (115, 143), 0.1: (337, 510)}
     pub_cscp = {0.001: (301, 187, 210), 0.01: (321, 200, 225), 0.1: (654, 415, 463)}
@@ -46,16 +46,16 @@ def main():
             unit_times.append(tu); cscp_times.append(tc); inflows.append(inflow)
             lines.append(['return', phi, f'{inflow:.1f}% of inflow exposed (CSCP_{c.name})', tu, tc, c.name])
         ck.equal(f'phi={phi}: exposed share of the turnover inflow (%)', max(inflows), pub_inflow[phi],
-                 0 if phi == 0.1 else 1, 'Remark (re-importation)')
+                 0 if phi == 0.1 else 1, 'Online Resource 1, Section S1.1')
         ck.equal(f'phi={phi}: shortest unit time to 1%', min(unit_times), pub_unit[phi][0], None,
-                 'Remark (re-importation)')
+                 'Online Resource 1, Section S1.1')
         ck.equal(f'phi={phi}: longest unit time to 1%', max(unit_times), pub_unit[phi][1], None,
-                 'Remark (re-importation)')
+                 'Online Resource 1, Section S1.1')
         for c, tc, e in zip(('x1', 'x2', 'x3'), cscp_times, pub_cscp[phi]):
-            ck.equal(f'phi={phi}: CSCP_{c} time to 1%', tc, e, None, 'Remark (re-importation)')
+            ck.equal(f'phi={phi}: CSCP_{c} time to 1%', tc, e, None, 'Online Resource 1, Section S1.1')
     save_table('reimportation', ['experiment', 'rate', 'floor / inflow', 'unit: steps to 1%',
                                  'CSCP: steps to 1%', 'CSCP'], lines,
-               'Remark on re-importation of the incumbent (scenario 1, tau_Y = 2 tau_X).')
+               'Online Resource 1, Section S1.1: re-importation of the incumbent (scenario 1, tau_Y = 2 tau_X).')
     return ck.report()
 
 

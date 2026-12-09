@@ -48,26 +48,27 @@ def A_I(m, DE, DI):
     return sum(q ** j for j in range(DE + 1, DE + DI + 1))
 
 
-def R_df(tau, K, m, DE, DI):
-    """Endemicity threshold, Eq. (5)."""
-    return tau * K * A_I(m, DE, DI)
+def R_df(tau, K, m, DE, DI, zeta=0.0):
+    """Endemicity threshold R_df = (1 - zeta) tau K A_I (Section 2.1)."""
+    return (1.0 - zeta) * tau * K * A_I(m, DE, DI)
 
 
-def fixed_point(tau, K, m, DE, DI):
-    """Endemic fixed point (p_S*, p_N*) of a single-strain unit (Lemma A.1.2).
+def fixed_point(tau, K, m, DE, DI, zeta=0.0):
+    """Endemic fixed point (p_S*, p_N*) of a single-strain unit (Lemma A.1.2), with an
+    immune fraction zeta among the arrivals (Section 2.1).
 
-    p_N* is the unique root in (0, m/q) of N = (1 - qN/m)(1 - (1 - tau A_I N)^K).
-    Returns (1, 0) if R_df <= 1.
+    p_N* is the unique root in (0, (1 - zeta) m/q) of
+    N = ((m(1 - zeta) - qN)/m)(1 - (1 - tau A_I N)^K).  Returns (1 - zeta, 0) if R_df <= 1.
     """
     q = 1.0 - m
     A = A_I(m, DE, DI)
-    if tau * K * A <= 1.0:
-        return 1.0, 0.0
+    if R_df(tau, K, m, DE, DI, zeta) <= 1.0:
+        return 1.0 - zeta, 0.0
 
     def g(x):  # Phi(x)/x: positive below the root, negative above it
-        return (1.0 - q / m * x) * (-math.expm1(K * math.log1p(-tau * A * x))) / x - 1.0
+        return ((1.0 - zeta) - q / m * x) * (-math.expm1(K * math.log1p(-tau * A * x))) / x - 1.0
 
-    lo, hi = m * 1e-14, min(m / q, 1.0 / (tau * A)) * (1 - 1e-15)
+    lo, hi = m * 1e-14, min((1.0 - zeta) * m / q, 1.0 / (tau * A)) * (1 - 1e-15)
     for _ in range(200):
         mid = 0.5 * (lo + hi)
         if g(mid) > 0:
@@ -75,7 +76,7 @@ def fixed_point(tau, K, m, DE, DI):
         else:
             hi = mid
     N = 0.5 * (lo + hi)
-    return 1.0 - q / m * N, N
+    return (1.0 - zeta) - q / m * N, N
 
 
 class TwoStrainUnit:
@@ -83,12 +84,15 @@ class TwoStrainUnit:
     in which Y is never seeded.
 
     step() advances from step t to t+1 and returns the quantities at step t.
-    Optional inputs per step: seeding sigma_X, sigma_Y (Section 2.1), arrival fractions
-    a_X, a_Y and immune arrival fraction z (finite-population variant, Section 3.2), and
-    the contact intensity K (shift extension, Theorem 4)."""
+    Optional inputs per step: seeding sigma_X, sigma_Y (Section 2.1), the immune
+    fraction z among the arrivals (the constant zeta of Section 2.1 by default; the
+    time-dependent zeta(t) of the finite-population variant, Section 3.2(ii)), the
+    contact intensity K (Theorem 4), and exposed or infectious arrivals a_X, a_Y, which
+    are used only by the alternative arrival rule of Online Resource 1, Section S1.5."""
 
-    def __init__(self, tauX, tauY, K, m, DE, DI):
+    def __init__(self, tauX, tauY, K, m, DE, DI, zeta=0.0):
         self.tau = {'X': tauX, 'Y': tauY}
+        self.zeta = zeta
         self.K = K
         self.m = m
         self.q = 1.0 - m
@@ -96,21 +100,21 @@ class TwoStrainUnit:
         self.L = DE + DI
         self.wI = [self.q ** j for j in range(DE + 1, self.L + 1)]  # weights j = d..L
         self.wE = [self.q ** j for j in range(1, DE + 1)]
-        self.pS = 1.0
-        self.pR = 0.0
+        self.pS = 1.0 - zeta
+        self.pR = zeta
         # histories: index 0 holds c(t-1), index L-1 holds c(t-L)
         self.hist = {'X': [0.0] * self.L, 'Y': [0.0] * self.L}
         self.t = 0
 
     # ---- initial states -------------------------------------------------------------
     def set_naive(self, t0=0):
-        self.pS, self.pR, self.t = 1.0, 0.0, t0
+        self.pS, self.pR, self.t = 1.0 - self.zeta, self.zeta, t0
         self.hist = {'X': [0.0] * self.L, 'Y': [0.0] * self.L}
 
     def set_fixed_point(self, strain='X', t0=0, K=None):
         """Constant fixed-point history of one strain (shift extension)."""
         K = self.K if K is None else K
-        pS, pN = fixed_point(self.tau[strain], K, self.m, self.DE, self.DI)
+        pS, pN = fixed_point(self.tau[strain], K, self.m, self.DE, self.DI, self.zeta)
         other = 'Y' if strain == 'X' else 'X'
         self.pS = pS
         self.hist = {strain: [pN] * self.L, other: [0.0] * self.L}
@@ -128,8 +132,9 @@ class TwoStrainUnit:
         return sum(w * h[j - 1] for w, j in zip(self.wE, range(1, self.DE + 1)))
 
     # ---- one update ---------------------------------------------------------------------
-    def step(self, sigma_X=0.0, sigma_Y=0.0, a_X=0.0, a_Y=0.0, z=0.0, K=None):
+    def step(self, sigma_X=0.0, sigma_Y=0.0, a_X=0.0, a_Y=0.0, z=None, K=None):
         K = self.K if K is None else K
+        z = self.zeta if z is None else z
         m, q = self.m, self.q
         pI = {V: self.infectious(V) for V in 'XY'}
         pE = {V: self.exposed(V) for V in 'XY'}

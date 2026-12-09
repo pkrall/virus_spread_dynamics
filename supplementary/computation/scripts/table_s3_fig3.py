@@ -5,7 +5,7 @@ with 0.01 m at step 0.  Also computes the numbers in the remark on the rate of e
 (after Lemma A.1.4) and in the remark on replacement in the strong sense (after
 Corollary A.4.1)."""
 from common import Checker, save_table, save_series, plt, savefig, fmt
-from trtu_model.trtu import SCENARIOS, run_replacement, fixed_point
+from trtu_model.trtu import SCENARIOS, run_replacement, fixed_point, A_I
 from trtu_model.coupled import share_time, first_step
 
 T = 3000
@@ -87,6 +87,30 @@ def main():
     X = r['X']
     gf = X[2000] / X[1999]
     ck.equal('Growth factor of p_N,X converges to', gf, 0.883, 3, 'Remark (rate of elimination)')
+
+    # numerical observation (strain replacement), Section 3.3: seeding of the coupled
+    # systems of Table 3 (scenario 1, tau_Y = 2 tau_X)
+    u = SCENARIOS[1]
+    rows = run_replacement(u, 2.0, 2000, seed_step=0)
+    pIY = [x['pI_Y'] for x in rows]; pIX = [x['pI_X'] for x in rows]
+    src = 'Numerical observation (strain replacement)'
+    q, d, sig = 1 - u.m, u.DE + 1, 0.01 * u.m
+    ck.true('infectious mass of Y falls from q^d sigma_Y to q^(d+1) sigma_Y between steps d and d+1',
+            abs(pIY[d] - q ** d * sig) < 1e-15 and abs(pIY[d + 1] - q ** (d + 1) * sig) < 1e-15, src)
+    tmax = max(range(len(pIY)), key=lambda t: pIY[t])
+    ck.equal('infectious mass of Y: maximum', pIY[tmax], 0.10413, 5, src)
+    ck.equal('infectious mass of Y: step of the maximum after the introduction', tmax, 67, None, src)
+    ck.equal('infectious mass of Y: eventual level', pIY[-1], 0.05658, 5, src)
+    ck.true('seeding of X (infectious mass of X) is nonincreasing',
+            all(pIX[t + 1] <= pIX[t] for t in range(len(pIX) - 1)), src)
+    # remark after Lemma A.5.1: early crossing before t_ref
+    src = 'Lemma A.5.1, remark on t_ref'
+    _, pNX1 = fixed_point(u.tau, u.K, u.m, u.DE, u.DI)
+    rel = [v / (pNX1 * A_I(u.m, u.DE, u.DI)) for v in pIX]
+    ck.equal('p_I,X / p_I,X* at D_E + 1 = 4 steps after the introduction', rel[d], 0.99991, 5, src)
+    ck.equal('f = 0.99995: first crossing (steps after the introduction)',
+             next(t for t, v in enumerate(rel) if v <= 0.99995), 4, None, src)
+    ck.equal('t_ref (steps after the introduction)', d + u.DE, 7, None, src)
 
     p = plt()
     fig, ax = p.subplots(1, 2, figsize=(7.2, 2.8), sharey=True)

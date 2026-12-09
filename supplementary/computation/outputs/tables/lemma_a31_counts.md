@@ -1,4 +1,4 @@
-Counts in the remarks after Lemma A.3.1 (alpha/N_U = 0.1).
+Counts of Online Resource 1, Section S1.2 (alpha/N_U = 0.1).
 
 | CSCP | window (steps) | clusters seeded per individual in units | exposures generated within CSCP | CSCP exposures per individual in units |
 |---|---|---|---|---|

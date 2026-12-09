@@ -18,9 +18,11 @@ pip install -r requirements.txt      # numpy, matplotlib
 python run_all.py                    # about 10 s; writes outputs/ and outputs/CHECKS.md
 python run_all.py --ecdc             # additionally Table S6 (downloads the ECDC file)
 python tests/test_table_s6_synthetic.py
+python tests/test_waning.py          # waning rule against the bounds of Proposition A.8.1
+python scripts/table4_finite_population.py --admit-infected   # also Table 4 under the rule of S1.5
 ```
 
-`run_all.py` ends with a line of the form `Total: 598/598 checked values agree with the
+`run_all.py` ends with a line of the form `Total: 663/663 checked values agree with the
 published values` and exits with a non-zero status if any value disagrees. The individual
 comparisons, with their sources in the papers, are in `outputs/checks/*.json`, and the summary
 is in `outputs/CHECKS.md`. Each script in `scripts/` can also be run on its own from that folder.
@@ -35,16 +37,17 @@ only the Python standard library.
 |---|---|---|
 | Table 2, Fig. 2 | `scripts/table2_fig2.py` | `tables/table2.*`, `figures/fig2.*`, `data/fig2_*.csv` |
 | Tables S1, S2, Figs. S1, S2 | `scripts/tables_s1_s2.py` | `tables/table_s1.*`, `tables/table_s2.*`, `figures/fig_s1.*`, `figures/fig_s2.*` |
-| Table S3, Fig. 3; remark on the rate of elimination (after Lemma A.1.4); remark on replacement in the strong sense (after Corollary A.4.1) | `scripts/table_s3_fig3.py` | `tables/table_s3.*`, `figures/fig3.*` |
-| Parameters of CSCP_x1, x2, x3 (Section 3.3); example in Section 2; decay factors λ_X in Corollary A.4.1(f) | `scripts/cscp_examples.py` | `tables/cscp_examples.*`, `data/response_kernels.csv` |
-| Remark after Lemma A.2.2(a) (bound 2A/B = 0.175, limiting ratio 0.145); proof of Lemma A.7.3 (Appendix B.2.6) | `scripts/cscp_limits.py` | `tables/cscp_limits.*` |
-| Table 3, Figs. 4, 5; numerical observation (strain replacement); remark and remark (finite populations) after Lemma A.3.1 | `scripts/table3_figs4_5.py` | `tables/table3.*`, `tables/lemma_a31_counts.*`, `figures/fig4.*`, `figures/fig5.*` |
-| Table 4; remark on the scale of the approximation (Theorem 5), including the effect of infected arrivals | `scripts/table4_finite_population.py` | `tables/table4.*`, `tables/table4_remark.*`, `tables/table4_infected_arrivals.*` |
-| Remark on re-importation of the incumbent (after Lemma A.1.4) | `scripts/reimportation.py` | `tables/reimportation.*` |
+| Table S3, Fig. 3; remark on the rate of elimination (after Lemma A.1.4); remark on replacement in the strong sense (after Corollary A.4.1); seeding of Y and X in the numerical observation (strain replacement); remark on t_ref in Lemma A.5.1 | `scripts/table_s3_fig3.py` | `tables/table_s3.*`, `figures/fig3.*` |
+| Parameters of CSCP_x1, x2, x3 (Section 3.3); example in Section 2 | `scripts/cscp_examples.py` | `tables/cscp_examples.*`, `data/response_kernels.csv` |
+| Remark after Lemma A.2.2(a) (bound 2A/B = 0.175, limiting ratio 0.145) | `scripts/cscp_limits.py` | `tables/cscp_limits.*` |
+| Table 3, Figs. 4, 5; numerical observation (strain replacement); remark after Lemma A.3.1; Online Resource 1, Section S1.2 (cluster and exposure counts) | `scripts/table3_figs4_5.py` | `tables/table3.*`, `tables/lemma_a31_counts.*`, `figures/fig4.*`, `figures/fig5.*` |
+| Online Resource 1, Section S1.3 (stochastic ordering of cascade ages) | `scripts/stochastic_order.py` | `tables/stochastic_order.*` |
+| Table 4; remark on the scale of the approximation (Theorem 5); Section 3.2(i) (accounting of immune arrivals); Online Resource 1, Sections S1.4 and S1.5 | `scripts/table4_finite_population.py` | `tables/table4.*`, `tables/table4_remark.*`, `tables/table4_admit_infected.*` (with `--admit-infected`) |
+| Online Resource 1, Section S1.1 (re-importation of the incumbent and return seeding) | `scripts/reimportation.py` | `tables/reimportation.*` |
 | Fig. 6, Fig. S3 (plateaus, Lemma A.6.1) | `scripts/plateaus_fig6_figs3.py` | `figures/fig6.*`, `figures/fig_s3.*` |
 | Fig. 7 (fading of perturbations, Corollary A.7.2) | `scripts/perturbation_fig7.py` | `figures/fig7.*`, `data/fig7.csv` |
 | Lemma A.1.1 (turnover bound m†, maximizer of p_N*, quintic example with Galois group S5) | `scripts/turnover_maximum.py` | `tables/turnover_maximum.*` |
-| Appendix B.1.3 (certificates for Table 2 and Tables S1, S2) | `scripts/certificates.py` | `certificates/*.txt`, `tables/certificates_summary.*` |
+| Appendices B.1.3 and B.4.2 (certificates for Table 2 and Tables S1, S2) | `scripts/certificates.py` | `certificates/*.txt`, `tables/certificates_summary.*` |
 | Arithmetic of Tables S4, S5, S7 and the numbers quoted from them (Sections S2.1, S2.2, S2.4) | `scripts/tables_s4_s5_s7.py` | `tables/table_s7_declines.*` |
 | Table S6 and its threshold sensitivity (Section S2.2) | `scripts/table_s6_alpha_delta.py` | `tables/table_s6.*`, `tables/table_s6_sensitivity.*` |
 
@@ -58,19 +61,23 @@ checks the shares, estimated case numbers and relative declines derived from the
   is the delayed vector (p_S(t), c(t−1), …, c(t−L)), L = D_E + D_I, where c is the cohort
   inflow into the exposed compartment. Exposed and infectious fractions are the cohort
   sums (2). Exposures are allocated between the strains by rule (3), seeding follows the rule
-  for p_Ñ,V with seed 0.01 m, and the fixed point is computed as in Lemma A.1.2.
+  for p_Ñ,V with seed 0.01 m, and the fixed point is computed as in Lemma A.1.2. A fraction
+  ζ of the arrivals is immune (ζ = 0 in all examples of the model; time-dependent ζ(t) in
+  the finite-population variant).
 - `cscp.py`: the cluster-state chain of Appendix C (chain binomial within clusters of size n),
   expected in-cluster cascade sizes, the response kernel h(a), the decay factor, the
   stationary abundances for constant seeding (shift extension) and the abundance recursion
   with time-dependent parameters.
 - `coupled.py`: the coupled system (Section 2.4, κ_V(t) = α p_I,V(t)) and the
-  finite-population variant of Section 3.2 (exchange, arrivals a_V and z, acceptance
-  1 − u(t−1)); r = 0 gives the model. `infected_arrivals=False` sets a_V = 0, which is
-  used for the statement on infected arrivals in the remark on the scale of the
-  approximation. It also contains the replacement measures used in
-  Tables 3, 4 and S3.
+  finite-population variant of Section 3.2: (i) exchange with the departure counter D,
+  (ii) arrivals drawn from the members who are neither exposed nor infectious, immune with
+  probability ζ(t) = z(t)/(1 − a_X(t) − a_Y(t)), (iii) acceptance 1 − u(t−1) with the cap
+  min{1, M/J(t)}, (iv) waning at rate `w` (cluster-level renewal after H = nL steps).
+  r = 0 gives the model. `account='conserving'` gives the account of Online Resource 1,
+  Section S1.4, and `arrivals='admit_infected'` the rule of Section S1.5. It also contains
+  the replacement measures used in Tables 3, 4 and S3.
 - `interval.py`, `certify.py`: 80-digit outward-rounded interval arithmetic and the
-  certificates of Appendix B.1.3.
+  certificates of Appendices B.1.3 and B.4.2.
 
 Conventions that matter for the numbers:
 
@@ -81,7 +88,7 @@ Conventions that matter for the numbers:
   constant seeding α p_I,X*.
 - **Order within a step.** At step t, κ_V(t) is computed from the unit's history first. The
   cluster abundances are then advanced to step t, and only then does the unit expose and
-  update to t+1. The unit uses the arrivals a_V(t) and z(t) in the variant.
+  update to t+1. In the variant, the unit uses the immune fraction ζ(t) of the arrivals.
 - **Counted steps.** The Y share is counted from the first step after the seeding of Y at
   which it reaches 1% to the first step at which it reaches 95%, both included.
 - **Elapsed steps.** These are differences of step indices: from the seeding of Y to the
@@ -89,7 +96,7 @@ Conventions that matter for the numbers:
   to the first step at or below 1%.
 - **Fig. 7.** The perturbed parameters are used in the updates that produce the states at
   steps 200 to 219.
-- **Re-importation remark.** In the second experiment, the return seeding is
+- **Re-importation (Online Resource 1, Section S1.1).** In the second experiment, the return seeding is
   σ_V(t) = φ ℐ_V(t−1) for both strains at every step. The X-only steady state with return is
   reached by running X alone for 8,000 steps.
 
@@ -109,11 +116,13 @@ contains:
 Additions, multiplications and divisions use the decimal module's correctly rounded
 operations with directed rounding. Integer powers use repeated directed multiplication.
 Non-integer powers, which are needed for the 20-step ramps, use exp and ln, widened by two
-units in the last place. The results agree with Appendix B.1.3 to all printed digits:
+units in the last place. The results agree with Appendices B.1.3 and B.4.2 to all printed
+digits:
 
-- scenario 3: H at the published bracket equals 3.5299·10⁻¹⁸ and −2.4611·10⁻¹⁷;
-  ‖DF²⁴‖ ≤ 0.846151839477; the trajectory enters the box at step 203 at distance
-  3.0640403924·10⁻⁵;
+- scenario 3: the enclosures of p_N at steps 32, 53, 79 and 103 (B.1.3); the fixed-point
+  bracket, with H equal to 3.5299·10⁻¹⁸ and −2.4611·10⁻¹⁷ at its ends, and
+  p_S* ∈ [0.2654505499315444, 0.2654505499315445]; ‖DF²⁴‖ ≤ 0.846151839477; the trajectory
+  enters the box at step 203 at distance 3.0640403924·10⁻⁵ (B.4.2);
 - the bounds 0.9072, 0.8869, 0.8956 and 0.8917 and the entry steps 588, 229, 123 and 154 for
   scenarios 1, 2, 4 and 5;
 - the entry steps 92, 95 and 99 (Table S1) and 161, 163 and 148 (Table S2).
@@ -141,7 +150,8 @@ computation/
   trtu_model/           model code (transmission units, seeded populations, coupling,
                         finite-population variant, interval arithmetic, certificates)
   scripts/              one script per group of tables and figures; common.py holds helpers
-  tests/                synthetic test of the Table S6 pipeline
+  tests/                synthetic test of the Table S6 pipeline; consistency test of the
+                        waning rule (Proposition A.8.1)
   outputs/              generated: tables (CSV and Markdown), figures (PNG and PDF),
                         data series (CSV), certificates (TXT), checks (JSON), CHECKS.md
   data/                 (created on demand) ECDC variant file for Table S6

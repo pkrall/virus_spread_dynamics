@@ -229,8 +229,8 @@ class Abundance:
 
 
 # The three seeded populations of Section 3.3 (Gamma_total = 10, D_E = 3, D_I = 4)
-RHO_BAR_X2 = 0.06094531916  # Gamma_C* = 4, n = 7 (ten significant digits, Section 3.3)
-RHO_BAR_X3 = 0.08131295535  # Gamma_C* = 3, n = 5
+RHO_BAR_X2 = 0.06094531916  # Gamma_C* = 4, n = 7 (Section 3.3 prints 0.06095)
+RHO_BAR_X3 = 0.08131295535  # Gamma_C* = 3, n = 5 (Section 3.3 prints 0.081313)
 
 
 def example_cscps(DE=3, DI=4, Gamma_total=10.0, exact=True):

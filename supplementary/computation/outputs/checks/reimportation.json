@@ -4,167 +4,167 @@
   "computed": 0.0035,
   "expected": 0.0035,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "eps=1e-05: steps until X falls to 1%",
   "computed": 82,
   "expected": 82,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "eps=0.0001: floor of X exposures generated in the unit (% of p_N,X*)",
   "computed": 0.035,
   "expected": 0.035,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "eps=0.0001: steps until X falls to 1%",
   "computed": 82,
   "expected": 82,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "eps=0.001: floor of X exposures generated in the unit (% of p_N,X*)",
   "computed": 0.35,
   "expected": 0.35,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "eps=0.001: steps until X falls to 1%",
   "computed": 84,
   "expected": 84,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: exposed share of the turnover inflow (%)",
   "computed": 0.1,
   "expected": 0.1,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: shortest unit time to 1%",
   "computed": 83,
   "expected": 83,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: longest unit time to 1%",
   "computed": 83,
   "expected": 83,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: CSCP_x1 time to 1%",
   "computed": 301,
   "expected": 301,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: CSCP_x2 time to 1%",
   "computed": 187,
   "expected": 187,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.001: CSCP_x3 time to 1%",
   "computed": 210,
   "expected": 210,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: exposed share of the turnover inflow (%)",
   "computed": 1.1,
   "expected": 1.1,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: shortest unit time to 1%",
   "computed": 115,
   "expected": 115,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: longest unit time to 1%",
   "computed": 143,
   "expected": 143,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: CSCP_x1 time to 1%",
   "computed": 321,
   "expected": 321,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: CSCP_x2 time to 1%",
   "computed": 200,
   "expected": 200,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.01: CSCP_x3 time to 1%",
   "computed": 225,
   "expected": 225,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: exposed share of the turnover inflow (%)",
   "computed": 19.0,
   "expected": 19,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: shortest unit time to 1%",
   "computed": 337,
   "expected": 337,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: longest unit time to 1%",
   "computed": 510,
   "expected": 510,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: CSCP_x1 time to 1%",
   "computed": 654,
   "expected": 654,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: CSCP_x2 time to 1%",
   "computed": 415,
   "expected": 415,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  },
  {
   "label": "phi=0.1: CSCP_x3 time to 1%",
   "computed": 463,
   "expected": 463,
   "ok": true,
-  "source": "Remark (re-importation)"
+  "source": "Online Resource 1, Section S1.1"
  }
 ]

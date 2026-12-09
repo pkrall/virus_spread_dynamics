@@ -1,4 +1,4 @@
-Interval certificates of Appendix B.1.3 (80-digit outward rounding).
+Interval certificates of Appendices B.1.3 and B.4.2 (80-digit outward rounding).
 
 | Example | K | box radius r | P | ||DF^P|| on B <= | entry step | extrema certified | seconds |
 |---|---|---|---|---|---|---|---|

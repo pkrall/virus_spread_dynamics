@@ -333,111 +333,111 @@
   "computed": 67.34768682611539,
   "expected": "[67, 68.5]",
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1 (67% to 68%)"
+  "source": "Online Resource 1, Section S1.2 (67% to 68%)"
  },
  {
   "label": "mass action: CSCP exposures over the window",
   "computed": 15.0,
   "expected": 15,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: share generated within the CSCP over the window",
   "computed": 67.58533273159942,
   "expected": "[67, 68.5]",
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1 (67% to 68%)"
+  "source": "Online Resource 1, Section S1.2 (67% to 68%)"
  },
  {
   "label": "CSCP_x2: clusters newly seeded during replacement",
   "computed": 2.4,
   "expected": 2.4,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: share generated within the CSCP over the window",
   "computed": 67.48816684763035,
   "expected": "[67, 68.5]",
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1 (67% to 68%)"
+  "source": "Online Resource 1, Section S1.2 (67% to 68%)"
  },
  {
   "label": "CSCP_x3: clusters newly seeded during replacement",
   "computed": 3.5,
   "expected": 3.5,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: I_X(400) within 1% of stationary level",
   "computed": 0.9925757251361826,
   "expected": "[0.99, 1.01]",
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: finite start, X to 1%",
   "computed": 185,
   "expected": 185,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: clusters seeded through step 400",
   "computed": 2.05,
   "expected": 2.05,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: clusters over steps 0-585",
   "computed": 4.4,
   "expected": 4.4,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x2: CSCP exposures over steps 0-585",
   "computed": 17.0,
   "expected": 17,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: I_X(400) within 1% of stationary level",
   "computed": 0.9933121368096578,
   "expected": "[0.99, 1.01]",
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: finite start, X to 1%",
   "computed": 209,
   "expected": 209,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: clusters seeded through step 400",
   "computed": 2.68,
   "expected": 2.68,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: clusters over steps 0-609",
   "computed": 6.2,
   "expected": 6.2,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  },
  {
   "label": "CSCP_x3: CSCP exposures over steps 0-609",
   "computed": 18.0,
   "expected": 18,
   "ok": true,
-  "source": "Remark (finite populations) after Lemma A.3.1"
+  "source": "Online Resource 1, Section S1.2"
  }
 ]

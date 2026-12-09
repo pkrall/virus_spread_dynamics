@@ -28,13 +28,6 @@
   "source": "Section 3.3 and the example of Section 2"
  },
  {
-  "label": "CSCP_x1: decay factor lambda_X of the response kernel",
-  "computed": 0.981,
-  "expected": 0.981,
-  "ok": true,
-  "source": "Corollary A.4.1(f)"
- },
- {
   "label": "CSCP_x2: expected total cascade size",
   "computed": 10.0,
   "expected": 10.0,
@@ -56,9 +49,9 @@
   "source": "Section 3.3 and the example of Section 2"
  },
  {
-  "label": "CSCP_x2: in-cluster probability (10 significant digits)",
-  "computed": 0.06094531916,
-  "expected": 0.06094531916,
+  "label": "CSCP_x2: in-cluster probability by bisection",
+  "computed": 0.06095,
+  "expected": 0.06095,
   "ok": true,
   "source": "Section 3.3 and the example of Section 2"
  },
@@ -68,13 +61,6 @@
   "expected": 0.0375,
   "ok": true,
   "source": "Section 3.3 and the example of Section 2"
- },
- {
-  "label": "CSCP_x2: decay factor lambda_X of the response kernel",
-  "computed": 0.963,
-  "expected": 0.963,
-  "ok": true,
-  "source": "Corollary A.4.1(f)"
  },
  {
   "label": "Section 2 example: clusters per cascade 1/(1 - R_c)",
@@ -105,9 +91,9 @@
   "source": "Section 3.3 and the example of Section 2"
  },
  {
-  "label": "CSCP_x3: in-cluster probability (10 significant digits)",
-  "computed": 0.08131295535,
-  "expected": 0.08131295535,
+  "label": "CSCP_x3: in-cluster probability by bisection",
+  "computed": 0.081313,
+  "expected": 0.081313,
   "ok": true,
   "source": "Section 3.3 and the example of Section 2"
  },
@@ -117,12 +103,5 @@
   "expected": 0.0583,
   "ok": true,
   "source": "Section 3.3 and the example of Section 2"
- },
- {
-  "label": "CSCP_x3: decay factor lambda_X of the response kernel",
-  "computed": 0.969,
-  "expected": 0.969,
-  "ok": true,
-  "source": "Corollary A.4.1(f)"
  }
 ]

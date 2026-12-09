@@ -1,4 +1,4 @@
-"""Interval-arithmetic certificates of Appendix B.1.3 (Lemma A.1.3, Theorem 2(a)) for the
+"""Interval-arithmetic certificates of Appendices B.1.3 and B.4.2 (Lemma A.1.3, Theorem 2(a)) for the
 five scenarios of Table 2 and for the K ramps of Online Resource 1, Tables S1 and S2.
 
 Each certificate encloses the endemic fixed point, proves that the P-step map is a
@@ -18,7 +18,7 @@ SCENARIOS = {  # tau, K, m, D_E, D_I, box radius r, power P, extremum steps (Tab
     4: ('0.12', 20, '0.035', 3, 4, '5e-5', 15, (22, 34, 54)),
     5: ('0.12', 20, '0.020', 4, 5, '5e-5', 21, (26, 41, 66)),
 }
-PUB = {  # Appendix B.1.3: derivative bound (as printed), entry step
+PUB = {  # Appendix B.4.2: derivative bound (as printed), entry step
     1: ('0.9072', 588), 2: ('0.8869', 229), 3: ('0.846151839477', 203), 4: ('0.8956', 123),
     5: ('0.8917', 154)}
 RAMPS = {  # table: (K0, K1, box of scenario, extremum steps per ramp length, entry steps)
@@ -29,7 +29,8 @@ RAMPS = {  # table: (K0, K1, box of scenario, extremum steps per ramp length, en
 
 def main():
     ck = Checker('certificates')
-    src = 'Appendix B.1.3'
+    src = 'Appendix B.4.2'
+    src_ext = 'Appendix B.1.3'
     summary = []
     for k, (tau, K, m, DE, DI, r, P, (a, b, c)) in SCENARIOS.items():
         t0 = time.time()
@@ -45,7 +46,7 @@ def main():
                 res['norm_bound'] <= Decimal(bound) < 1, src)
         ck.equal(f'Scenario {k}: entry step', res['entry_step'], entry, None, src)
         for lab, kind, step, e, ok in res['extrema']:
-            ck.true(f'Scenario {k}: {lab} at step {step} certified', ok, src)
+            ck.true(f'Scenario {k}: {lab} at step {step} certified', ok, src_ext if k == 3 else src)
         if k == 3:
             hl, hh = res['H_at_published_bracket']
             ck.true('Scenario 3: H(0.02664168989885590) > 3.5299e-18', hl.lo > Decimal('3.5299e-18'), src)
@@ -56,7 +57,13 @@ def main():
                               (79, '0.03122697', '0.03122701'), (103, '0.02516950', '0.02516951')):
                 e = res['pN'][t]
                 ck.true(f'Scenario 3: enclosure of p_N({t}) inside the published [{lo}, {hi}]',
-                        Decimal(lo) <= e.lo and e.hi <= Decimal(hi), src)
+                        Decimal(lo) <= e.lo and e.hi <= Decimal(hi), src_ext)
+            pN = res['pN']
+            ck.true('Scenario 3: enclosures at steps 102 and 104 show that step 103 is a local minimum',
+                    pN[103].hi < pN[102].lo and pN[103].hi < pN[104].lo, src_ext)
+            S = res['X_star'][0]
+            ck.true('Scenario 3: p_S* inside the published [0.2654505499315444, 0.2654505499315445]',
+                    Decimal('0.2654505499315444') <= S.lo and S.hi <= Decimal('0.2654505499315445'), src)
         summary.append([f'Table 2, scenario {k}', K, r, P, str(up12(res['norm_bound'])),
                         res['entry_step'], 'yes' if all(e[4] for e in res['extrema']) else 'NO',
                         f'{time.time() - t0:.1f}'])
@@ -87,7 +94,7 @@ def main():
                             f'{time.time() - t0:.1f}'])
     save_table('certificates_summary', ['Example', 'K', 'box radius r', 'P', '||DF^P|| on B <=',
                                         'entry step', 'extrema certified', 'seconds'], summary,
-               'Interval certificates of Appendix B.1.3 (80-digit outward rounding).')
+               'Interval certificates of Appendices B.1.3 and B.4.2 (80-digit outward rounding).')
     return ck.report()
 
 

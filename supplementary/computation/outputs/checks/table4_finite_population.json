@@ -197,8 +197,8 @@
  },
  {
   "label": "Table 4 r=1e-3 CSCP_x1 column 2",
-  "computed": 267,
-  "expected": 267,
+  "computed": 266,
+  "expected": 266,
   "ok": true,
   "source": "Table 4"
  },
@@ -218,8 +218,8 @@
  },
  {
   "label": "Table 4 r=1e-3 CSCP_x2 column 2",
-  "computed": 179,
-  "expected": 179,
+  "computed": 178,
+  "expected": 178,
   "ok": true,
   "source": "Table 4"
  },
@@ -253,15 +253,15 @@
  },
  {
   "label": "Table 4 r=1/(100n) CSCP_x1 column 1",
-  "computed": 110,
-  "expected": 110,
+  "computed": 109,
+  "expected": 109,
   "ok": true,
   "source": "Table 4"
  },
  {
   "label": "Table 4 r=1/(100n) CSCP_x1 column 2",
-  "computed": 171,
-  "expected": 171,
+  "computed": 170,
+  "expected": 170,
   "ok": true,
   "source": "Table 4"
  },
@@ -288,15 +288,15 @@
  },
  {
   "label": "Table 4 r=1/(100n) CSCP_x2 column 3",
-  "computed": 140,
-  "expected": 140,
+  "computed": 142,
+  "expected": 142,
   "ok": true,
   "source": "Table 4"
  },
  {
   "label": "Table 4 r=1/(100n) CSCP_x3 column 1",
-  "computed": 106,
-  "expected": 106,
+  "computed": 107,
+  "expected": 107,
   "ok": true,
   "source": "Table 4"
  },
@@ -428,8 +428,8 @@
  },
  {
   "label": "r=1/(100n) CSCP_x1: unit exposures of X fall to 1% of their previous level",
-  "computed": 82,
-  "expected": 82,
+  "computed": 81,
+  "expected": 81,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
@@ -462,28 +462,42 @@
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-5 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-5 CSCP_x1: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-4 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-4 CSCP_x1: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1e-3 CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x1: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1/(100n) CSCP_x1: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x1: share or X-to-1% time shorter than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: share and X-to-1% times no longer than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: share or X-to-1% time shorter than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
@@ -497,28 +511,42 @@
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-5 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-5 CSCP_x2: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-4 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-4 CSCP_x2: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1e-3 CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x2: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1/(100n) CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x2: share or X-to-1% time shorter than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: share and X-to-1% times no longer than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: share or X-to-1% time shorter than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
@@ -532,28 +560,42 @@
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-5 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-5 CSCP_x3: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=2e-4 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "label": "r=2e-4 CSCP_x3: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1e-3 CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x3: share and X-to-1% times no longer than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "r=1/(100n) CSCP_x3: variant not slower than the model (share, X to 1%)",
+  "label": "r=1e-3 CSCP_x3: share or X-to-1% time shorter than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: share and X-to-1% times no longer than in the model",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: share or X-to-1% time shorter than in the model",
   "computed": true,
   "expected": true,
   "ok": true,
@@ -567,10 +609,388 @@
   "source": "Remark (scale of the approximation)"
  },
  {
-  "label": "infected arrivals: largest change of the Table 4 times (steps)",
+  "label": "conserving account: all replacement times of Table 4 unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 5.02,
+  "expected": 5.02,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: non-susceptible at step 1100, conserving (%)",
+  "computed": 4.97,
+  "expected": 4.97,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 5.4,
+  "expected": 5.4,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: non-susceptible at step 1100, conserving (%)",
+  "computed": 5.34,
+  "expected": 5.34,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 5.3,
+  "expected": 5.3,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: non-susceptible at step 1100, conserving (%)",
+  "computed": 5.25,
+  "expected": 5.25,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 30.54,
+  "expected": 30.54,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x1: non-susceptible at step 1100, conserving (%)",
+  "computed": 27.32,
+  "expected": 27.32,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 7.43,
+  "expected": 7.43,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x2: non-susceptible at step 1100, conserving (%)",
+  "computed": 7.32,
+  "expected": 7.32,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: non-susceptible at step 1100, Section 3.2 (%)",
+  "computed": 9.72,
+  "expected": 9.72,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "r=1/(100n) CSCP_x3: non-susceptible at step 1100, conserving (%)",
+  "computed": 9.51,
+  "expected": 9.51,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.4"
+ },
+ {
+  "label": "conserving account: largest change apart from mass action, 100 clusters (pp)",
+  "computed": 0.21,
+  "expected": 0.21,
+  "ok": true,
+  "source": "Section 3.2(i)"
+ },
+ {
+  "label": "conserving account: mass action, 100 clusters, Section 3.2 (%)",
+  "computed": 31.0,
+  "expected": 31,
+  "ok": true,
+  "source": "Section 3.2(i)"
+ },
+ {
+  "label": "conserving account: mass action, 100 clusters, conserving (%)",
+  "computed": 27.0,
+  "expected": 27,
+  "ok": true,
+  "source": "Section 3.2(i)"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x1: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x1: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x2: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x2: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x3: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=0 (model) CSCP_x3: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x1: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x1: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x2: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x2: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x3: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-5 CSCP_x3: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x1: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x1: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x2: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x2: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x3: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=2e-4 CSCP_x3: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x1: 141 / 267 / 229",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x1: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x2: 100 / 179 / 131",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x2: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x3: unchanged",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1e-3 CSCP_x3: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x1: 110 / 171 / \u2013",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x1: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x2: 100 / 176 / 140",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x2: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x3: 106 / 189 / \u2013",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals, r=1/(100n) CSCP_x3: unit X to 1% of previous level",
+  "computed": 82,
+  "expected": 82,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "admitting infected arrivals: largest change of the Table 4 entries (steps)",
   "computed": 2,
   "expected": "[0, 2]",
   "ok": true,
-  "source": "Remark (scale of the approximation)"
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: I_X(400) / X-only level, admitting infected arrivals (%)",
+  "computed": 91.46,
+  "expected": 91.46,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x1: I_X(400) / X-only level, rule of Section 3.2 (%)",
+  "computed": 91.32,
+  "expected": 91.32,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: I_X(400) / X-only level, admitting infected arrivals (%)",
+  "computed": 93.34,
+  "expected": 93.34,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x2: I_X(400) / X-only level, rule of Section 3.2 (%)",
+  "computed": 93.19,
+  "expected": 93.19,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: I_X(400) / X-only level, admitting infected arrivals (%)",
+  "computed": 92.85,
+  "expected": 92.85,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "r=1e-3 CSCP_x3: I_X(400) / X-only level, rule of Section 3.2 (%)",
+  "computed": 92.7,
+  "expected": 92.7,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "non-susceptible fractions: largest difference between the two rules (pp)",
+  "computed": 0.08079678142322577,
+  "expected": "[0, 0.09]",
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
+ },
+ {
+  "label": "mass action, 100 clusters, admitting infected arrivals: non-susceptible (%)",
+  "computed": 30.62,
+  "expected": 30.62,
+  "ok": true,
+  "source": "Online Resource 1, Section S1.5"
  }
 ]

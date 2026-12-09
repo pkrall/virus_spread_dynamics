@@ -488,5 +488,61 @@
   "expected": 0.883,
   "ok": true,
   "source": "Remark (rate of elimination)"
+ },
+ {
+  "label": "infectious mass of Y falls from q^d sigma_Y to q^(d+1) sigma_Y between steps d and d+1",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical observation (strain replacement)"
+ },
+ {
+  "label": "infectious mass of Y: maximum",
+  "computed": 0.10413,
+  "expected": 0.10413,
+  "ok": true,
+  "source": "Numerical observation (strain replacement)"
+ },
+ {
+  "label": "infectious mass of Y: step of the maximum after the introduction",
+  "computed": 67,
+  "expected": 67,
+  "ok": true,
+  "source": "Numerical observation (strain replacement)"
+ },
+ {
+  "label": "infectious mass of Y: eventual level",
+  "computed": 0.05658,
+  "expected": 0.05658,
+  "ok": true,
+  "source": "Numerical observation (strain replacement)"
+ },
+ {
+  "label": "seeding of X (infectious mass of X) is nonincreasing",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Numerical observation (strain replacement)"
+ },
+ {
+  "label": "p_I,X / p_I,X* at D_E + 1 = 4 steps after the introduction",
+  "computed": 0.99991,
+  "expected": 0.99991,
+  "ok": true,
+  "source": "Lemma A.5.1, remark on t_ref"
+ },
+ {
+  "label": "f = 0.99995: first crossing (steps after the introduction)",
+  "computed": 4,
+  "expected": 4,
+  "ok": true,
+  "source": "Lemma A.5.1, remark on t_ref"
+ },
+ {
+  "label": "t_ref (steps after the introduction)",
+  "computed": 7,
+  "expected": 7,
+  "ok": true,
+  "source": "Lemma A.5.1, remark on t_ref"
  }
 ]
