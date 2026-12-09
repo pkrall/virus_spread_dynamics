@@ -1,0 +1,912 @@
+[
+ {
+  "label": "2021-W22: B.1.1.7 share (%)",
+  "computed": 98.2,
+  "expected": 98.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W22: B.1.617.2 share (%)",
+  "computed": 0.8,
+  "expected": 0.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W22: estimated B.1.1.7",
+  "computed": 5564,
+  "expected": 5564,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W22: estimated B.1.617.2",
+  "computed": 47,
+  "expected": 47,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W23: B.1.1.7 share (%)",
+  "computed": 96.3,
+  "expected": 96.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W23: B.1.617.2 share (%)",
+  "computed": 3.3,
+  "expected": 3.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W23: estimated B.1.1.7",
+  "computed": 2718,
+  "expected": 2718,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W23: estimated B.1.617.2",
+  "computed": 92,
+  "expected": 92,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W24: B.1.1.7 share (%)",
+  "computed": 91.1,
+  "expected": 91.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W24: B.1.617.2 share (%)",
+  "computed": 8.3,
+  "expected": 8.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W24: estimated B.1.1.7",
+  "computed": 1511,
+  "expected": 1511,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W24: estimated B.1.617.2",
+  "computed": 139,
+  "expected": 139,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W25: B.1.1.7 share (%)",
+  "computed": 65.1,
+  "expected": 65.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W25: B.1.617.2 share (%)",
+  "computed": 33.8,
+  "expected": 33.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W25: estimated B.1.1.7",
+  "computed": 861,
+  "expected": 861,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W25: estimated B.1.617.2",
+  "computed": 448,
+  "expected": 448,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W26: B.1.1.7 share (%)",
+  "computed": 31.1,
+  "expected": 31.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W26: B.1.617.2 share (%)",
+  "computed": 68.0,
+  "expected": 68.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W26: estimated B.1.1.7",
+  "computed": 833,
+  "expected": 833,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W26: estimated B.1.617.2",
+  "computed": 1824,
+  "expected": 1824,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W27: B.1.1.7 share (%)",
+  "computed": 13.1,
+  "expected": 13.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W27: B.1.617.2 share (%)",
+  "computed": 86.6,
+  "expected": 86.6,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W27: estimated B.1.1.7",
+  "computed": 605,
+  "expected": 605,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W27: estimated B.1.617.2",
+  "computed": 4004,
+  "expected": 4004,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W28: B.1.1.7 share (%)",
+  "computed": 5.4,
+  "expected": 5.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W28: B.1.617.2 share (%)",
+  "computed": 94.5,
+  "expected": 94.5,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W28: estimated B.1.1.7",
+  "computed": 365,
+  "expected": 365,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W28: estimated B.1.617.2",
+  "computed": 6448,
+  "expected": 6448,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W29: B.1.1.7 share (%)",
+  "computed": 2.6,
+  "expected": 2.6,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W29: B.1.617.2 share (%)",
+  "computed": 97.3,
+  "expected": 97.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W29: estimated B.1.1.7",
+  "computed": 137,
+  "expected": 137,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W29: estimated B.1.617.2",
+  "computed": 5156,
+  "expected": 5156,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W30: B.1.1.7 share (%)",
+  "computed": 1.0,
+  "expected": 1.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W30: B.1.617.2 share (%)",
+  "computed": 98.9,
+  "expected": 98.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W30: estimated B.1.1.7",
+  "computed": 62,
+  "expected": 62,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W30: estimated B.1.617.2",
+  "computed": 6189,
+  "expected": 6189,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W31: B.1.1.7 share (%)",
+  "computed": 0.7,
+  "expected": 0.7,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W31: B.1.617.2 share (%)",
+  "computed": 99.2,
+  "expected": 99.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W31: estimated B.1.1.7",
+  "computed": 43,
+  "expected": 43,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2021-W31: estimated B.1.617.2",
+  "computed": 6310,
+  "expected": 6310,
+  "ok": true,
+  "source": "Online Resource 1, Table S4"
+ },
+ {
+  "label": "2022-W20: BA.2 share (%)",
+  "computed": 84.7,
+  "expected": 84.7,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: BA.2+L452X share (%)",
+  "computed": 9.1,
+  "expected": 9.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: BA.4 share (%)",
+  "computed": 1.8,
+  "expected": 1.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: BA.5 share (%)",
+  "computed": 3.9,
+  "expected": 3.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: estimated BA.2 (+)",
+  "computed": 3587,
+  "expected": 3587,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: estimated BA.4",
+  "computed": 68,
+  "expected": 68,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W20: estimated BA.5",
+  "computed": 150,
+  "expected": 150,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: BA.2 share (%)",
+  "computed": 67.1,
+  "expected": 67.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: BA.2+L452X share (%)",
+  "computed": 14.0,
+  "expected": 14.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: BA.4 share (%)",
+  "computed": 3.7,
+  "expected": 3.7,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: BA.5 share (%)",
+  "computed": 14.2,
+  "expected": 14.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: estimated BA.2 (+)",
+  "computed": 2483,
+  "expected": 2483,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: estimated BA.4",
+  "computed": 112,
+  "expected": 112,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W21: estimated BA.5",
+  "computed": 434,
+  "expected": 434,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: BA.2 share (%)",
+  "computed": 50.3,
+  "expected": 50.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: BA.2+L452X share (%)",
+  "computed": 13.8,
+  "expected": 13.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: BA.4 share (%)",
+  "computed": 5.1,
+  "expected": 5.1,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: BA.5 share (%)",
+  "computed": 30.5,
+  "expected": 30.5,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: estimated BA.2 (+)",
+  "computed": 2221,
+  "expected": 2221,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: estimated BA.4",
+  "computed": 176,
+  "expected": 176,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W22: estimated BA.5",
+  "computed": 1055,
+  "expected": 1055,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: BA.2 share (%)",
+  "computed": 30.9,
+  "expected": 30.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: BA.2+L452X share (%)",
+  "computed": 14.7,
+  "expected": 14.7,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: BA.4 share (%)",
+  "computed": 7.4,
+  "expected": 7.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: BA.5 share (%)",
+  "computed": 46.9,
+  "expected": 46.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: estimated BA.2 (+)",
+  "computed": 2338,
+  "expected": 2338,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: estimated BA.4",
+  "computed": 378,
+  "expected": 378,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W23: estimated BA.5",
+  "computed": 2405,
+  "expected": 2405,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: BA.2 share (%)",
+  "computed": 18.9,
+  "expected": 18.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: BA.2+L452X share (%)",
+  "computed": 10.4,
+  "expected": 10.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: BA.4 share (%)",
+  "computed": 8.0,
+  "expected": 8.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: BA.5 share (%)",
+  "computed": 62.6,
+  "expected": 62.6,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: estimated BA.2 (+)",
+  "computed": 2094,
+  "expected": 2094,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: estimated BA.4",
+  "computed": 568,
+  "expected": 568,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W24: estimated BA.5",
+  "computed": 4467,
+  "expected": 4467,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: BA.2 share (%)",
+  "computed": 10.5,
+  "expected": 10.5,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: BA.2+L452X share (%)",
+  "computed": 8.2,
+  "expected": 8.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: BA.4 share (%)",
+  "computed": 7.9,
+  "expected": 7.9,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: BA.5 share (%)",
+  "computed": 73.4,
+  "expected": 73.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: estimated BA.2 (+)",
+  "computed": 1640,
+  "expected": 1640,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: estimated BA.4",
+  "computed": 688,
+  "expected": 688,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W25: estimated BA.5",
+  "computed": 6429,
+  "expected": 6429,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: BA.2 share (%)",
+  "computed": 5.0,
+  "expected": 5.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: BA.2+L452X share (%)",
+  "computed": 5.4,
+  "expected": 5.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: BA.4 share (%)",
+  "computed": 7.0,
+  "expected": 7.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: BA.5 share (%)",
+  "computed": 82.4,
+  "expected": 82.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: estimated BA.2 (+)",
+  "computed": 1126,
+  "expected": 1126,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: estimated BA.4",
+  "computed": 756,
+  "expected": 756,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W26: estimated BA.5",
+  "computed": 8884,
+  "expected": 8884,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: BA.2 share (%)",
+  "computed": 3.4,
+  "expected": 3.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: BA.2+L452X share (%)",
+  "computed": 3.3,
+  "expected": 3.3,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: BA.4 share (%)",
+  "computed": 7.7,
+  "expected": 7.7,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: BA.5 share (%)",
+  "computed": 85.5,
+  "expected": 85.5,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: estimated BA.2 (+)",
+  "computed": 822,
+  "expected": 822,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: estimated BA.4",
+  "computed": 950,
+  "expected": 950,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W27: estimated BA.5",
+  "computed": 10538,
+  "expected": 10538,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: BA.2 share (%)",
+  "computed": 1.2,
+  "expected": 1.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: BA.2+L452X share (%)",
+  "computed": 2.0,
+  "expected": 2.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: BA.4 share (%)",
+  "computed": 6.2,
+  "expected": 6.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: BA.5 share (%)",
+  "computed": 90.4,
+  "expected": 90.4,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: estimated BA.2 (+)",
+  "computed": 383,
+  "expected": 383,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: estimated BA.4",
+  "computed": 752,
+  "expected": 752,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W28: estimated BA.5",
+  "computed": 10889,
+  "expected": 10889,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: BA.2 share (%)",
+  "computed": 0.8,
+  "expected": 0.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: BA.2+L452X share (%)",
+  "computed": 1.0,
+  "expected": 1.0,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: BA.4 share (%)",
+  "computed": 5.8,
+  "expected": 5.8,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: BA.5 share (%)",
+  "computed": 92.2,
+  "expected": 92.2,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: estimated BA.2 (+)",
+  "computed": 187,
+  "expected": 187,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: estimated BA.4",
+  "computed": 598,
+  "expected": 598,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "2022-W29: estimated BA.5",
+  "computed": 9449,
+  "expected": 9449,
+  "ok": true,
+  "source": "Online Resource 1, Table S5"
+ },
+ {
+  "label": "Alpha estimate W22",
+  "computed": 5564,
+  "expected": 5564,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "Alpha estimate W31",
+  "computed": 43,
+  "expected": 43,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "Delta estimate W22",
+  "computed": 47,
+  "expected": 47,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "Delta estimate W31",
+  "computed": 6310,
+  "expected": 6310,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.2 (+) estimate W20",
+  "computed": 3587,
+  "expected": 3587,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.2 (+) estimate W29",
+  "computed": 187,
+  "expected": 187,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.5 estimate W20",
+  "computed": 150,
+  "expected": 150,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.5 maximum (W28)",
+  "computed": 10889,
+  "expected": 10889,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.5 estimate W29",
+  "computed": 9449,
+  "expected": 9449,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "BA.2 (+) one-week increase W22 -> W23 (2,221 -> 2,338), the only increase",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "Alpha continues to decline W25 -> W26 (861 -> 833)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "decline of estimated Alpha incidence W22 -> W24 (%)",
+  "computed": 72.8,
+  "expected": 72.8,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.1"
+ },
+ {
+  "label": "weekly decline of estimated Alpha W22 -> W23 (%)",
+  "computed": 51.1,
+  "expected": 51.1,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.2"
+ },
+ {
+  "label": "weekly decline of estimated Alpha W23 -> W24 (%)",
+  "computed": 44.4,
+  "expected": 44.4,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.2"
+ },
+ {
+  "label": "weekly decline of estimated Alpha W24 -> W25 (%)",
+  "computed": 43.0,
+  "expected": 43.0,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.2"
+ },
+ {
+  "label": "weekly decline of estimated Alpha W25 -> W26 (%)",
+  "computed": 3.3,
+  "expected": 3.3,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.2"
+ },
+ {
+  "label": "Munich: peak week",
+  "computed": 40,
+  "expected": 40,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.4"
+ },
+ {
+  "label": "Munich: W44 as % of the peak",
+  "computed": 9.2,
+  "expected": 9.2,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.4"
+ },
+ {
+  "label": "Berlin: peak week",
+  "computed": 41,
+  "expected": 41,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.4"
+ },
+ {
+  "label": "Berlin: W45 as % of the peak",
+  "computed": 31.3,
+  "expected": 31.3,
+  "ok": true,
+  "source": "Online Resource 1, Section S2.4"
+ }
+]

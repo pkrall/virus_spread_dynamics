@@ -31,6 +31,9 @@ class CoupledSetup:
     seed_Y: Optional[int] = 50  # step at which Y is seeded (None: never)
     T: int = 1000
     r: float = 0.0              # N_U / N_C (finite-population variant); 0 = model
+    # variant only: exposed or infectious arrivals a_V(t) (Section 3.2 (ii)); False sets
+    # a_V = 0 (remark on the scale of the approximation: effect of infected arrivals)
+    infected_arrivals: bool = True
     # optional perturbation of the CSCP parameters: f(t) -> (rho_bar, rho)
     cscp_params_at: Optional[Callable] = None
     # optional return seeding into the unit (remark on re-importation):
@@ -90,8 +93,11 @@ def run(setup: CoupledSetup):
             newY = abY.step(kY, rb, rho, accept)
         u_aff = u_aff + r * n * (newX + newY)
         IX, IY = abX.new_exposures(), abY.new_exposures()
-        aX = r * abX.exposed_or_infectious()
-        aY = r * abY.exposed_or_infectious()
+        if setup.infected_arrivals:
+            aX = r * abX.exposed_or_infectious()
+            aY = r * abY.exposed_or_infectious()
+        else:
+            aX = aY = 0.0
         z = r * (abX.removed() + abY.removed()) + r * D
         sX = sY = 0.0
         if setup.start == 'naive' and setup.seed_X is not None and t == setup.seed_X:

@@ -24,7 +24,7 @@ PUBLISHED = {
 def main():
     ck = Checker('table4_finite_population')
     cscps = example_cscps()
-    table, runs = [], {}
+    table, runs, computed = [], {}, {}
     for lab, rf in R_VALUES:
         line = [lab]
         for j, c in enumerate(cscps):
@@ -35,6 +35,7 @@ def main():
             IX = [r['I_X'] for r in rows]; IY = [r['I_Y'] for r in rows]
             sh = share_time(IY, IX, 400)
             d1, d90 = decline_times(IX, lv['I'], 400)
+            computed[(lab, c.name)] = (sh, d1, d90)
             line.append(f"{sh} / {d1} / {d90 if d90 is not None else '–'}")
             for k, (v, e) in enumerate(zip((sh, d1, d90), PUBLISHED[lab][j])):
                 ck.equal(f'Table 4 r={lab} CSCP_{c.name} column {k + 1}', v, e, None, 'Table 4')
@@ -72,12 +73,40 @@ def main():
                                  'unit: X to 1% of its level at step 400 (steps)',
                                  'unit: X to 1% of the model fixed point (steps)'], lines,
                'Numbers in the remark on the scale of the approximation (Theorem 5).')
-    # the variant is conservative for the time to 1% and the Y-share time
-    for j, c in enumerate(cscps):
+    src = 'Remark (scale of the approximation)'
+    # the variant is conservative for the Y-share time and the time to 1% (computed values)
+    for c in cscps:
+        model = computed[('0 (model)', c.name)]
         for lab, _ in R_VALUES[1:]:
+            v = computed[(lab, c.name)]
             ck.true(f'r={lab} CSCP_{c.name}: variant not slower than the model (share, X to 1%)',
-                    all(PUBLISHED[lab][j][k] <= PUBLISHED['0 (model)'][j][k] for k in (0, 1)),
-                    'Remark (scale of the approximation)')
+                    all(v[k] <= model[k] for k in (0, 1)), src)
+        # r = 2e-5: the times differ from those of the model by at most one step
+        v = computed[('2e-5', c.name)]
+        ck.true(f'r=2e-5 CSCP_{c.name}: times differ from the model by at most one step',
+                all(abs(a - b) <= 1 for a, b in zip(v, model) if a is not None and b is not None), src)
+    # infected arrivals (a_V) change the times by at most two steps
+    worst = 0
+    arr_rows = []
+    for lab, rf in R_VALUES[1:]:
+        for c in cscps:
+            setup = CoupledSetup(UNIT, 2.0, c, start='naive', seed_X=0, seed_Y=400, T=1100,
+                                 r=rf(c.n), infected_arrivals=False)
+            rows = run(setup)
+            lv = x_only_levels(setup)
+            IX = [r['I_X'] for r in rows]; IY = [r['I_Y'] for r in rows]
+            d1, d90 = decline_times(IX, lv['I'], 400)
+            v0 = (share_time(IY, IX, 400), d1, d90)
+            v = computed[(lab, c.name)]
+            diff = max(abs(a - b) for a, b in zip(v, v0) if a is not None and b is not None)
+            worst = max(worst, diff)
+            arr_rows.append([lab, c.name, ' / '.join(str(x) if x is not None else '–' for x in v),
+                             ' / '.join(str(x) if x is not None else '–' for x in v0), diff])
+    ck.within('infected arrivals: largest change of the Table 4 times (steps)', worst, 0, 2, src)
+    save_table('table4_infected_arrivals', ['r', 'CSCP', 'with infected arrivals (Table 4)',
+                                            'without infected arrivals (a_V = 0)', 'largest difference'],
+               arr_rows, 'Effect of infected arrivals on the Table 4 times (remark on the scale of '
+                         'the approximation).')
     return ck.report()
 
 

@@ -87,7 +87,7 @@ def main():
                table, 'Table 3. Fluctuations and strain replacement in the transmission unit '
                       '(scenario 1) and in the three CSCPs.')
 
-    # ---- remark after Lemma A.3.1 -----------------------------------------------------
+    # ---- remarks after Lemma A.3.1 ----------------------------------------------------
     AI = A_I(UNIT.m, UNIT.DE, UNIT.DI)
     s = 0.1 * AI
     G = 10.0
@@ -110,30 +110,30 @@ def main():
         gen = (I - k) / (I + pn)
         lines.append([c.name, w, f'{clusters:.2f}', f'{100 * gen:.1f}%', f'{I:.1f}'])
         ck.within(f'CSCP_{c.name}: share generated within the CSCP over the window', 100 * gen, 67, 68.5,
-                  'Remark after Lemma A.3.1 (67% to 68%)')
+                  'Remark (finite populations) after Lemma A.3.1 (67% to 68%)')
         if c.name == 'x1':
-            ck.equal('mass action: CSCP exposures over the window', I, 15, 0, 'Remark after Lemma A.3.1')
+            ck.equal('mass action: CSCP exposures over the window', I, 15, 0, 'Remark (finite populations) after Lemma A.3.1')
         else:
             ck.equal(f'CSCP_{c.name}: clusters newly seeded during replacement', clusters,
-                     {'x2': 2.4, 'x3': 3.5}[c.name], 1, 'Remark after Lemma A.3.1')
+                     {'x2': 2.4, 'x3': 3.5}[c.name], 1, 'Remark (finite populations) after Lemma A.3.1')
     for c in cscps[1:]:
         rows = naive[c.name]
         lvc = x_only_levels(CoupledSetup(UNIT, 2.0, c))
         IX = [r['I_X'] for r in rows]
         ck.within(f'CSCP_{c.name}: I_X(400) within 1% of stationary level', IX[400] / lvc['I'],
-                  0.99, 1.01, 'Remark after Lemma A.3.1')
+                  0.99, 1.01, 'Remark (finite populations) after Lemma A.3.1')
         w = decline_times(IX, lvc['I'], 400)[0]
         ck.equal(f'CSCP_{c.name}: finite start, X to 1%', w, {'x2': 185, 'x3': 209}[c.name], None,
-                 'Remark after Lemma A.3.1')
+                 'Remark (finite populations) after Lemma A.3.1')
         c400 = sum(r['new_clusters_X'] + r['new_clusters_Y'] for r in rows[:401])
         cw = sum(r['new_clusters_X'] + r['new_clusters_Y'] for r in rows[:400 + w + 1])
         Iw = sum(r['I_X'] + r['I_Y'] for r in rows[:400 + w + 1])
         ck.equal(f'CSCP_{c.name}: clusters seeded through step 400', c400,
-                 {'x2': 2.05, 'x3': 2.68}[c.name], 2, 'Remark after Lemma A.3.1')
+                 {'x2': 2.05, 'x3': 2.68}[c.name], 2, 'Remark (finite populations) after Lemma A.3.1')
         ck.equal(f'CSCP_{c.name}: clusters over steps 0-{400 + w}', cw,
-                 {'x2': 4.4, 'x3': 6.2}[c.name], 1, 'Remark after Lemma A.3.1')
+                 {'x2': 4.4, 'x3': 6.2}[c.name], 1, 'Remark (finite populations) after Lemma A.3.1')
         ck.equal(f'CSCP_{c.name}: CSCP exposures over steps 0-{400 + w}', Iw,
-                 {'x2': 17, 'x3': 18}[c.name], 0, 'Remark after Lemma A.3.1')
+                 {'x2': 17, 'x3': 18}[c.name], 0, 'Remark (finite populations) after Lemma A.3.1')
         lines.append([c.name + ' (finite start)', f'0-{400 + w}', f'{cw:.2f} ({c400:.2f} through step 400)', '', f'{Iw:.1f}'])
     save_table('lemma_a31_counts', ['CSCP', 'window (steps)', 'clusters seeded per individual in units',
                                     'exposures generated within CSCP', 'CSCP exposures per individual in units'],

@@ -1,0 +1,121 @@
+[
+ {
+  "label": "bound 2A/B (Gamma = 10, n = 7)",
+  "computed": 0.175,
+  "expected": 0.175,
+  "ok": true,
+  "source": "Remark after Lemma A.2.2(a)"
+ },
+ {
+  "label": "limiting ratio of the exposure-reduction times",
+  "computed": 0.145,
+  "expected": 0.145,
+  "ok": true,
+  "source": "Remark after Lemma A.2.2(a)"
+ },
+ {
+  "label": "ratio settled as the in-cluster probability tends to one",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark after Lemma A.2.2(a)"
+ },
+ {
+  "label": "G3(11/100) < 3/2",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "3/2 < G3(3/25)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "G3(11/50) > 19/10",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "G3 agrees with the in-cluster chain (n = 3, D_E = 1, D_I = 2)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "2 - (1 - p)^2 agrees with the in-cluster chain (n = 2, D_E = 1, D_I = 2)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 1: baseline total cascade size",
+  "computed": "57/23",
+  "expected": "57/23",
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 2: baseline total cascade size",
+  "computed": "57/23",
+  "expected": "57/23",
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 3: baseline total cascade size",
+  "computed": "57/23",
+  "expected": "57/23",
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 2: in-cluster cascade size at p* (chain)",
+  "computed": 1.5,
+  "expected": 1.5,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 3: in-cluster cascade size at 1 - 1/sqrt(2) (chain)",
+  "computed": 1.5,
+  "expected": 1.5,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 1: Y reproduction number 68/57",
+  "computed": "68/57",
+  "expected": "68/57",
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 1 is Y-supercritical",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 2 is Y-supercritical",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ },
+ {
+  "label": "system 3 remains Y-subcritical",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Proof of Lemma A.7.3 (Appendix B.2.6)"
+ }
+]

@@ -490,6 +490,13 @@
   "source": "Remark (scale of the approximation)"
  },
  {
+  "label": "r=2e-5 CSCP_x1: times differ from the model by at most one step",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
   "label": "r=2e-5 CSCP_x2: variant not slower than the model (share, X to 1%)",
   "computed": true,
   "expected": true,
@@ -512,6 +519,13 @@
  },
  {
   "label": "r=1/(100n) CSCP_x2: variant not slower than the model (share, X to 1%)",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x2: times differ from the model by at most one step",
   "computed": true,
   "expected": true,
   "ok": true,
@@ -542,6 +556,20 @@
   "label": "r=1/(100n) CSCP_x3: variant not slower than the model (share, X to 1%)",
   "computed": true,
   "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "r=2e-5 CSCP_x3: times differ from the model by at most one step",
+  "computed": true,
+  "expected": true,
+  "ok": true,
+  "source": "Remark (scale of the approximation)"
+ },
+ {
+  "label": "infected arrivals: largest change of the Table 4 times (steps)",
+  "computed": 2,
+  "expected": "[0, 2]",
   "ok": true,
   "source": "Remark (scale of the approximation)"
  }

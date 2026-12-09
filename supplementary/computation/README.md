@@ -20,7 +20,7 @@ python run_all.py --ecdc             # additionally Table S6 (downloads the ECDC
 python tests/test_table_s6_synthetic.py
 ```
 
-`run_all.py` ends with a line of the form `Total: 444/444 checked values agree with the
+`run_all.py` ends with a line of the form `Total: 598/598 checked values agree with the
 published values` and exits with a non-zero status if any value disagrees. The individual
 comparisons, with their sources in the papers, are in `outputs/checks/*.json`, and the summary
 is in `outputs/CHECKS.md`. Each script in `scripts/` can also be run on its own from that folder.
@@ -36,18 +36,21 @@ only the Python standard library.
 | Table 2, Fig. 2 | `scripts/table2_fig2.py` | `tables/table2.*`, `figures/fig2.*`, `data/fig2_*.csv` |
 | Tables S1, S2, Figs. S1, S2 | `scripts/tables_s1_s2.py` | `tables/table_s1.*`, `tables/table_s2.*`, `figures/fig_s1.*`, `figures/fig_s2.*` |
 | Table S3, Fig. 3; remark on the rate of elimination (after Lemma A.1.4); remark on replacement in the strong sense (after Corollary A.4.1) | `scripts/table_s3_fig3.py` | `tables/table_s3.*`, `figures/fig3.*` |
-| Parameters of CSCP_x1, x2, x3 (Section 3.3); example in Section 2 | `scripts/cscp_examples.py` | `tables/cscp_examples.*`, `data/response_kernels.csv` |
-| Table 3, Figs. 4, 5; numerical observation (strain replacement); remarks after Lemma A.3.1 | `scripts/table3_figs4_5.py` | `tables/table3.*`, `tables/lemma_a31_counts.*`, `figures/fig4.*`, `figures/fig5.*` |
-| Table 4; remark on the scale of the approximation (Theorem 5) | `scripts/table4_finite_population.py` | `tables/table4.*`, `tables/table4_remark.*` |
+| Parameters of CSCP_x1, x2, x3 (Section 3.3); example in Section 2; decay factors λ_X in Corollary A.4.1(f) | `scripts/cscp_examples.py` | `tables/cscp_examples.*`, `data/response_kernels.csv` |
+| Remark after Lemma A.2.2(a) (bound 2A/B = 0.175, limiting ratio 0.145); proof of Lemma A.7.3 (Appendix B.2.6) | `scripts/cscp_limits.py` | `tables/cscp_limits.*` |
+| Table 3, Figs. 4, 5; numerical observation (strain replacement); remark and remark (finite populations) after Lemma A.3.1 | `scripts/table3_figs4_5.py` | `tables/table3.*`, `tables/lemma_a31_counts.*`, `figures/fig4.*`, `figures/fig5.*` |
+| Table 4; remark on the scale of the approximation (Theorem 5), including the effect of infected arrivals | `scripts/table4_finite_population.py` | `tables/table4.*`, `tables/table4_remark.*`, `tables/table4_infected_arrivals.*` |
 | Remark on re-importation of the incumbent (after Lemma A.1.4) | `scripts/reimportation.py` | `tables/reimportation.*` |
 | Fig. 6, Fig. S3 (plateaus, Lemma A.6.1) | `scripts/plateaus_fig6_figs3.py` | `figures/fig6.*`, `figures/fig_s3.*` |
 | Fig. 7 (fading of perturbations, Corollary A.7.2) | `scripts/perturbation_fig7.py` | `figures/fig7.*`, `data/fig7.csv` |
 | Lemma A.1.1 (turnover bound m†, maximizer of p_N*, quintic example with Galois group S5) | `scripts/turnover_maximum.py` | `tables/turnover_maximum.*` |
 | Appendix B.1.3 (certificates for Table 2 and Tables S1, S2) | `scripts/certificates.py` | `certificates/*.txt`, `tables/certificates_summary.*` |
+| Arithmetic of Tables S4, S5, S7 and the numbers quoted from them (Sections S2.1, S2.2, S2.4) | `scripts/tables_s4_s5_s7.py` | `tables/table_s7_declines.*` |
 | Table S6 and its threshold sensitivity (Section S2.2) | `scripts/table_s6_alpha_delta.py` | `tables/table_s6.*`, `tables/table_s6_sensitivity.*` |
 
-Fig. 1 is a schematic and is not generated. Tables S4, S5 and S7 of Online Resource 1 are
-compiled from the official sources cited there and involve no computation.
+Fig. 1 is a schematic and is not generated. The counts in Tables S4, S5 and S7 of Online
+Resource 1 are taken from the official sources cited there; `scripts/tables_s4_s5_s7.py`
+checks the shares, estimated case numbers and relative declines derived from them.
 
 ## Model code (`trtu_model/`)
 
@@ -62,7 +65,9 @@ compiled from the official sources cited there and involve no computation.
   with time-dependent parameters.
 - `coupled.py`: the coupled system (Section 2.4, κ_V(t) = α p_I,V(t)) and the
   finite-population variant of Section 3.2 (exchange, arrivals a_V and z, acceptance
-  1 − u(t−1)); r = 0 gives the model. It also contains the replacement measures used in
+  1 − u(t−1)); r = 0 gives the model. `infected_arrivals=False` sets a_V = 0, which is
+  used for the statement on infected arrivals in the remark on the scale of the
+  approximation. It also contains the replacement measures used in
   Tables 3, 4 and S3.
 - `interval.py`, `certify.py`: 80-digit outward-rounded interval arithmetic and the
   certificates of Appendix B.1.3.
