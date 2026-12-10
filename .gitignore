@@ -4,3 +4,5 @@ simulations/SpreadOnTorus/packages/
 simulations/SpreadOnTorus/TRTU_TRTA_CSCP/packages/
 simulations/SpreadOnTorus/TRTU_TRTA_CSCP/x64/
 simulations/SpreadOnTorus/TRTU_TRTA_CSCP/Generated Files/
+archive/
+temp/
