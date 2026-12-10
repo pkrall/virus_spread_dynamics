@@ -36,12 +36,18 @@
     <ClInclude Include="..\..\source\Services\Mathematica\MathematicaProxy.h">
       <Filter>Header Files\Services</Filter>
     </ClInclude>
+    <ClInclude Include="..\..\source\Services\Python\PythonProxy.h">
+      <Filter>Header Files\Services</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="TRTU_TRTA_CSCP_vs.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\Services\Mathematica\MathematicaProxy.cpp">
+      <Filter>Source Files\Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\Services\Python\PythonProxy.cpp">
       <Filter>Source Files\Services</Filter>
     </ClCompile>
   </ItemGroup>
@@ -57,5 +63,10 @@
     <Image Include="TRTU_TRTA_CSCP_vs.ico">
       <Filter>Resource Files</Filter>
     </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\source\Services\Python\python_server.py">
+      <Filter>Source Files\Services</Filter>
+    </None>
   </ItemGroup>
 </Project>
