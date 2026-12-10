@@ -1,9 +1,6 @@
-simulations/SpreadOnTorus/x64/
-simulations/SpreadOnTorus/.vs/
-simulations/SpreadOnTorus/packages/
-simulations/SpreadOnTorus/TRTU_TRTA_CSCP/packages/
-simulations/SpreadOnTorus/TRTU_TRTA_CSCP/x64/
-simulations/SpreadOnTorus/TRTU_TRTA_CSCP/Generated Files/
+simulations/SpreadOnTorus/TRTU_TRTA_CSCP/VS/TRTU_TRTA_CSCP_vs/.vs/
+simulations/SpreadOnTorus/TRTU_TRTA_CSCP/VS/TRTU_TRTA_CSCP_vs/x64/
+simulations/SpreadOnTorus/TRTU_TRTA_CSCP/VS/TRTU_TRTA_CSCP_vs/TRTU_TRT.f32d35de/
 archive/
 temp/
-
+simulations/SpreadOnTorus/TRTU_TRTA_CSCP/QT/TRTU_TRTA_CSCP_qt/build/
