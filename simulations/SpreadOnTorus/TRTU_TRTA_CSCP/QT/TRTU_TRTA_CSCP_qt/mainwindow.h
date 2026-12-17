@@ -17,6 +17,11 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
+private slots:
+    void onPbStartClicked();
+
+    void onPbCancelClicked();
+
 private:
     Ui::MainWindow *ui;
 };

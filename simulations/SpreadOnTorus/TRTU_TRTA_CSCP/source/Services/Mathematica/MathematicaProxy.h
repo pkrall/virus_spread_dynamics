@@ -26,7 +26,8 @@ namespace services
 			KernelConnectFailed,	// kernel not launched/connected (MathKernel.exe in the path?)
 			InvalidInput,			// no valid integer read from stdin
 			WstpError,				// WSTP reports an error on the link
-			UnexpectedResult		// the kernel's answer does not have the expected form
+            UnexpectedResult,		// the kernel's answer does not have the expected form
+            Timeout                 // the kernel's answer takes too long
 		};
 
 		constexpr MathematicaStatus(Value value) : value_(value) {}
@@ -84,11 +85,12 @@ namespace services
 		MathematicaStatus fail();
 
 		static std::unique_ptr<MathematicaProxy> instance_;
-		static std::mutex init_mutex_;
+        static std::timed_mutex timed_mutex_;
+        static std::mutex mutex_;
 
-		MathematicaStatus status_ = MathematicaStatus::OK;	// result of construction
+        MathematicaStatus status_ = MathematicaStatus::OK;	// result of construction
 		WSENV ep_ = (WSENV)0;
 		WSLINK lp_ = (WSLINK)0;
-		std::mutex mutex_;	// a WSTP link is not thread-safe
+
 	};
 }

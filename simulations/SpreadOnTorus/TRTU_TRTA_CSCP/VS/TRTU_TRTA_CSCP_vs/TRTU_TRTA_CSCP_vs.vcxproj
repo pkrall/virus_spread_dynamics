@@ -149,16 +149,26 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\source\Services\Configuration.h" />
     <ClInclude Include="..\..\source\Services\Mathematica\MathematicaProxy.h" />
+    <ClInclude Include="..\..\source\Services\Persistence\DB.h" />
     <ClInclude Include="..\..\source\Services\Python\PythonProxy.h" />
+    <ClInclude Include="..\..\source\Simulation.h" />
+    <ClInclude Include="Dialog.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="Resource.h" />
+    <ClInclude Include="SimulationDialog.h" />
     <ClInclude Include="targetver.h" />
     <ClInclude Include="TRTU_TRTA_CSCP_vs.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\source\Services\Configuration.cpp" />
     <ClCompile Include="..\..\source\Services\Mathematica\MathematicaProxy.cpp" />
+    <ClCompile Include="..\..\source\Services\Persistence\DB.cpp" />
     <ClCompile Include="..\..\source\Services\Python\PythonProxy.cpp" />
+    <ClCompile Include="..\..\source\Simulation.cpp" />
+    <ClCompile Include="Dialog.cpp" />
+    <ClCompile Include="SimulationDialog.cpp" />
     <ClCompile Include="TRTU_TRTA_CSCP_vs.cpp" />
   </ItemGroup>
   <ItemGroup>

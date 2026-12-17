@@ -19,6 +19,24 @@
     <Filter Include="Header Files\Services">
       <UniqueIdentifier>{61250383-6e51-46a0-883b-676c72b17175}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\Services\Mathematica">
+      <UniqueIdentifier>{54e19b4d-3cdc-4516-84c3-2b327a0f1bff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Services\Python">
+      <UniqueIdentifier>{61d84d05-0b9e-49b5-a50d-3c395ac83ae5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Services\Persistence">
+      <UniqueIdentifier>{b02f7cfc-180e-428c-b3a0-eb0245aa9d28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Services\Mathematica">
+      <UniqueIdentifier>{ac837c74-6d56-4fa7-a05f-f8aeabf67eee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Services\Persistence">
+      <UniqueIdentifier>{7547c178-955a-423a-a17f-0764f312d024}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Services\Python">
+      <UniqueIdentifier>{041b659d-0d08-4c3a-a10f-bcc68dac3302}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="framework.h">
@@ -34,10 +52,25 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="..\..\source\Services\Mathematica\MathematicaProxy.h">
-      <Filter>Header Files\Services</Filter>
+      <Filter>Header Files\Services\Mathematica</Filter>
     </ClInclude>
     <ClInclude Include="..\..\source\Services\Python\PythonProxy.h">
+      <Filter>Header Files\Services\Python</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\Services\Configuration.h">
       <Filter>Header Files\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\Services\Persistence\DB.h">
+      <Filter>Header Files\Services\Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\Simulation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Dialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationDialog.h">
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -45,10 +78,25 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\Services\Mathematica\MathematicaProxy.cpp">
-      <Filter>Source Files\Services</Filter>
+      <Filter>Source Files\Services\Mathematica</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\Services\Python\PythonProxy.cpp">
+      <Filter>Source Files\Services\Python</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\Services\Configuration.cpp">
       <Filter>Source Files\Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\Services\Persistence\DB.cpp">
+      <Filter>Source Files\Services\Persistence</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\Simulation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SimulationDialog.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -66,7 +114,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\source\Services\Python\python_server.py">
-      <Filter>Source Files\Services</Filter>
+      <Filter>Source Files\Services\Python</Filter>
     </None>
   </ItemGroup>
 </Project>

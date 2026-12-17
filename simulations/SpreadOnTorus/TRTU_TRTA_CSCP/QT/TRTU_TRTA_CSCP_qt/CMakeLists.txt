@@ -1,25 +1,31 @@
 cmake_minimum_required(VERSION 3.16)
-
 project(TRTU_TRTA_CSCP_qt VERSION 0.1 LANGUAGES CXX)
 
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Widgets)
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
+find_package(libpqxx CONFIG REQUIRED)
 
 set(PROJECT_SOURCES
     main.cpp
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
-    ../../source/Services/Mathematica/MathematicaProxy.h
-    ../../source/Services/Mathematica/MathematicaProxy.cpp
+    ../../source/Services/Mathematica/MathematicaProxy.h ../../source/Services/Mathematica/MathematicaProxy.cpp
+    ../../source/Services/Configuration.h ../../source/Services/Configuration.cpp
     ../../source/Services/Python/python_server.py ../../source/Services/Python/PythonProxy.cpp ../../source/Services/Python/PythonProxy.h
+    ../../source/Services/Configuration.cpp ../../source/Services/Configuration.h
+    ../../source/Services/Persistence/DB.cpp ../../source/Services/Persistence/DB.h
+    ../../source/Simulation.cpp ../../source/Simulation.h
+    .clangd
+    simulation_dialog.ui
+    simulation_dialog.h simulation_dialog.cpp
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
@@ -54,6 +60,7 @@ target_link_directories(TRTU_TRTA_CSCP_qt PRIVATE ${WSTP_DIR})
 target_link_libraries(TRTU_TRTA_CSCP_qt PRIVATE
     Qt${QT_VERSION_MAJOR}::Widgets
     wstp64i4.lib
+    libpqxx::pqxx
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

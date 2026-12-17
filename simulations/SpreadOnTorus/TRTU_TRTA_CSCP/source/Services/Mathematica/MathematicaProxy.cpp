@@ -1,7 +1,12 @@
 #include <stdio.h>
 #include <new>
+#include <condition_variable>
+#include <memory>
+#include <thread>
 
 #include "MathematicaProxy.h"
+#include "../Configuration.h"
+
 
 namespace services
 {
@@ -16,32 +21,67 @@ namespace services
 		case InvalidInput:			return "InvalidInput";
 		case WstpError:				return "WstpError";
 		case UnexpectedResult:		return "UnexpectedResult";
+        case Timeout:       		return "Timeout";
 		}
 		return "Unknown";
 	}
 
 
 	std::unique_ptr<MathematicaProxy> MathematicaProxy::instance_;
-	std::mutex MathematicaProxy::init_mutex_;
-
+    std::timed_mutex MathematicaProxy::timed_mutex_;
+    std::mutex MathematicaProxy::mutex_;
 
 	MathematicaStatus MathematicaProxy::init()
 	{
-		std::lock_guard<std::mutex> lock(init_mutex_);
+        using namespace std::chrono;
+        auto& cfg = services::Configuration::get_instance();
+        const auto deadline = steady_clock::now()
+                              + milliseconds(std::stoi(cfg.get(cfg.MATHEMATICA_INIT_TIMEOUT, "0")));
 
-		if (instance_)
-			return MathematicaStatus::OK;
+        std::unique_lock<std::timed_mutex> lock(timed_mutex_, deadline);
+        if (!lock.owns_lock())
+            return MathematicaStatus::Timeout;
 
-		// No make_unique, because the constructor is private.
-		instance_.reset(new (std::nothrow) MathematicaProxy());
-		if (!instance_)
-			return MathematicaStatus::WsInitializeFailed;
+        if (instance_)
+            return MathematicaStatus::OK;
 
-		MathematicaStatus status = instance_->status_;
-		if (status != MathematicaStatus::OK)
-			instance_.reset();	// the destructor cleans up whatever was already opened
+        struct State {
+            std::mutex m;
+            std::condition_variable cv;
+            bool done = false;
+            bool abandoned = false;
+            std::unique_ptr<MathematicaProxy> proxy;
+        };
+        auto st = std::make_shared<State>();
 
-		return status;
+        std::thread([st] {
+            // No make_unique, because the constructor is private.
+            std::unique_ptr<MathematicaProxy> p(new (std::nothrow) MathematicaProxy());
+
+            std::lock_guard<std::mutex> g(st->m);
+            if (st->abandoned)
+                return;                      // init() hat aufgegeben: p wird hier zerstört,
+            // der Destruktor räumt Link und Env auf
+            st->proxy = std::move(p);
+            st->done = true;
+            st->cv.notify_one();
+        }).detach();
+
+        std::unique_lock<std::mutex> lk(st->m);
+        if (!st->cv.wait_until(lk, deadline, [&] { return st->done; })) {
+            st->abandoned = true;
+            return MathematicaStatus::Timeout;
+        }
+
+        instance_ = std::move(st->proxy);
+        if (!instance_)
+            return MathematicaStatus::WsInitializeFailed;
+
+        MathematicaStatus status = instance_->status_;
+        if (status != MathematicaStatus::OK)
+            instance_.reset();  // the destructor cleans up whatever was already opened
+
+        return status;
 	}
 
 
@@ -61,7 +101,8 @@ namespace services
 			return;
 		}
 
-		lp_ = WSOpenString(ep_, " -linkmode launch -linkname MathKernel.exe", &err);
+        lp_ = WSOpenString(ep_, (std::string(" -linkmode launch -linkname ")
+                                + Configuration::get_instance().get(Configuration::get_instance().MATHEMATICA_LINKNAME,"")).c_str() , &err);
 		if (lp_ == (WSLINK)0) {
 			fprintf(stderr, "WSOpenString failed (WSTP error %d).\n", err);
 			status_ = MathematicaStatus::LinkOpenFailed;
