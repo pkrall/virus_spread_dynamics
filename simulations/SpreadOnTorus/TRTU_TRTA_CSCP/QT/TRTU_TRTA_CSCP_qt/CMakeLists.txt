@@ -26,6 +26,9 @@ set(PROJECT_SOURCES
     .clangd
     simulation_dialog.ui
     simulation_dialog.h simulation_dialog.cpp
+    ../../source/model/Cell.cpp ../../source/model/Cell.h ../../source/model/Strain.cpp ../../source/model/Strain.h
+    ../../source/model/CellSet.cpp ../../source/model/CellSet.h
+    ../../source/services/CellStatePropagation.cpp ../../source/services/CellStatePropagation.h
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)

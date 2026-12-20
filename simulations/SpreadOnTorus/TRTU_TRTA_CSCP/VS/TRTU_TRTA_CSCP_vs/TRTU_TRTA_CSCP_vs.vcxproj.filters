@@ -37,6 +37,12 @@
     <Filter Include="Source Files\Services\Python">
       <UniqueIdentifier>{041b659d-0d08-4c3a-a10f-bcc68dac3302}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\Model">
+      <UniqueIdentifier>{2488007d-68b0-4f2b-a855-f2a08e8386a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Model">
+      <UniqueIdentifier>{52bf0426-e19c-4849-a903-35e16a821ec3}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="framework.h">
@@ -57,9 +63,6 @@
     <ClInclude Include="..\..\source\Services\Python\PythonProxy.h">
       <Filter>Header Files\Services\Python</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\source\Services\Configuration.h">
-      <Filter>Header Files\Services</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\source\Services\Persistence\DB.h">
       <Filter>Header Files\Services\Persistence</Filter>
     </ClInclude>
@@ -72,6 +75,21 @@
     <ClInclude Include="SimulationDialog.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="..\..\source\model\Strain.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\model\Cell.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\model\CellSet.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\services\CellStatePropagation.h">
+      <Filter>Header Files\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\services\Configuration.h">
+      <Filter>Header Files\Services</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="TRTU_TRTA_CSCP_vs.cpp">
@@ -82,9 +100,6 @@
     </ClCompile>
     <ClCompile Include="..\..\source\Services\Python\PythonProxy.cpp">
       <Filter>Source Files\Services\Python</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\source\Services\Configuration.cpp">
-      <Filter>Source Files\Services</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\Services\Persistence\DB.cpp">
       <Filter>Source Files\Services\Persistence</Filter>
@@ -97,6 +112,21 @@
     </ClCompile>
     <ClCompile Include="SimulationDialog.cpp">
       <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\model\Cell.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\model\Strain.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\model\CellSet.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\services\CellStatePropagation.cpp">
+      <Filter>Source Files\Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\services\Configuration.cpp">
+      <Filter>Source Files\Services</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
