@@ -1,7 +1,6 @@
 #include "CellStatePropagation.h"
 
 #include <algorithm>
-#include <random>
 #include <stdexcept>
 #include <utility>
 
@@ -11,39 +10,45 @@
 namespace services
 {
 
+    // -----------------------------------------------------------------------
+    // RNG
+    // -----------------------------------------------------------------------
     namespace {
 
-        std::mt19937_64 make_rng(std::uint64_t seed, std::size_t index)
+        std::mt19937_64 make_engine(std::uint64_t seed, std::size_t stream)
         {
-            // seed_seq mixes base seed and thread index; fully specified by the
-            // standard, so the same (seed, index) gives the same sequence everywhere
+            // seed_seq mixes base seed and stream (= thread index); fully specified by
+            // the standard, so the same (seed, stream) gives the same sequence everywhere
             std::seed_seq seq{ static_cast<std::uint32_t>(seed),
                                static_cast<std::uint32_t>(seed >> 32),
-                               static_cast<std::uint32_t>(index) };
+                               static_cast<std::uint32_t>(stream) };
             return std::mt19937_64(seq);
         }
 
     } // namespace
 
+    RNG::RNG(std::uint64_t seed, std::size_t stream)
+        : engine(make_engine(seed, stream))
+    {}
+
     // -----------------------------------------------------------------------
     // Thread (private to CellStatePropagation)
     // Thread k of a pool of size n handles the cells k, k+n, k+2n, ...
-    // Each thread is supposed to propagare either exposure or state transition as
-    // a function of steps since exposure to a block of cells. Different threads handle 
-    // disjoint blocks of cells.
+    // Each thread propagates either exposure or state transition to its share
+    // of the cells. Different threads handle disjoint sets of cells.
     // -----------------------------------------------------------------------
-    class CellStatePropagationThread::Thread
+    class CellStatePropagation::CellStatePropagationThread : public RNG
     {
     public:
-        Thread(CellStatePropagationThread& pool, std::size_t index, std::size_t stride, std::uint64_t seed)
-            : index(index)
+        CellStatePropagationThread(CellStatePropagation& pool, std::size_t index, std::size_t stride, std::uint64_t seed)
+            : RNG(seed, index)
+            , index(index)
             , stride(stride)
-            , rng(make_rng(seed, index))
-            , thread(&CellStatePropagationThread::work, &pool, std::ref(*this))
+            , thread(&CellStatePropagation::work, &pool, std::ref(*this))
         {}
 
-        Thread(const Thread&) = delete;
-        Thread& operator=(const Thread&) = delete;
+        CellStatePropagationThread(const CellStatePropagationThread&) = delete;
+        CellStatePropagationThread& operator=(const CellStatePropagationThread&) = delete;
 
         void join()
         {
@@ -53,129 +58,114 @@ namespace services
 
         void proceed(std::vector<model::Cell*>* cells, int step)
         {
+            RNG* rng = this;   // the base class instance handed to the cells
             for (std::size_t i = index; i < cells->size(); i += stride)
-                proceed_cell(*(*cells)[i], step);
+                (*cells)[i]->proceed(rng, step);
         }
 
         void expose(std::vector<model::Cell*>* cells, int step)
         {
+            RNG* rng = this;
             for (std::size_t i = index; i < cells->size(); i += stride)
-                expose_cell(*(*cells)[i], step);
+                (*cells)[i]->expose(rng, step);
         }
 
     private:
-        void proceed_cell(model::Cell& cell, int step)
-        {
-            // TODO: state transition of one cell (random01() available)
-            (void)cell; (void)step;
-        }
-
-        void expose_cell(model::Cell& cell, int step)
-        {
-            // TODO: exposure of one cell (random01() available)
-            (void)cell; (void)step;
-        }
-
-        // Uniform random number in [0.0, 1.0); 53 random bits -> identical
-        // values on every platform/compiler.
-        double random01() noexcept { return static_cast<double>(rng() >> 11) * 0x1.0p-53; }
-
         const std::size_t index;
         const std::size_t stride;   // = pool size
-        std::mt19937_64   rng;
-        std::thread       thread;   // declared last: starts after the rest is initialised
+        std::thread       thread;   // declared last: starts after the rest (incl. RNG) is initialised
     };
 
     // -----------------------------------------------------------------------
     // CellStatePropagation
-    // this technically is a thread pool starting CellStatePropagationThreads 
+    // technically a thread pool starting CellStatePropagationThreads
     // to propagate exposure or proceeding in time through Cell sets
     // -----------------------------------------------------------------------
-    CellStatePropagationThread::CellStatePropagationThread(std::size_t threads, std::uint64_t seed)
-        : count_(std::max<std::size_t>(threads, 1))   // hardware_concurrency() may return 0
+    CellStatePropagation::CellStatePropagation(std::size_t pool_size, std::uint64_t seed)
+        : count(std::max<std::size_t>(pool_size, 1))   // hardware_concurrency() may return 0
     {
-        threads_.reserve(count_);
-        for (std::size_t k = 0; k < count_; ++k)
-            threads_.push_back(std::make_unique<Thread>(*this, k, count_, seed));
+        threads.reserve(count);
+        for (std::size_t k = 0; k < count; ++k)
+            threads.push_back(std::make_unique<CellStatePropagationThread>(*this, k, count, seed));
     }
 
-    CellStatePropagationThread::~CellStatePropagationThread()
+    CellStatePropagation::~CellStatePropagation()
     {
         {
-            std::lock_guard<std::mutex> lock(mutex_);
-            stop_ = true;
+            std::lock_guard<std::mutex> lock(mutex);
+            stop = true;
         }
-        start_cv_.notify_all();
-        for (auto& t : threads_)
+        start_cv.notify_all();
+        for (auto& t : threads)
             t->join();
     }
 
-    void CellStatePropagationThread::proceed(std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::proceed(std::vector<model::Cell*>* cells, int step)
     {
-        run([](Thread& t, std::vector<model::Cell*>* c, int s) { t.proceed(c, s); }, cells, step);
+        run([](CellStatePropagationThread& t, std::vector<model::Cell*>* c, int s) { t.proceed(c, s); }, cells, step);
     }
 
-    void CellStatePropagationThread::expose(std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::expose(std::vector<model::Cell*>* cells, int step)
     {
-        run([](Thread& t, std::vector<model::Cell*>* c, int s) { t.expose(c, s); }, cells, step);
+        run([](CellStatePropagationThread& t, std::vector<model::Cell*>* c, int s) { t.expose(c, s); }, cells, step);
     }
 
-    void CellStatePropagationThread::run(Job job, std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::run(Job job, std::vector<model::Cell*>* cells, int step)
     {
         if (cells == nullptr)
-            throw std::invalid_argument("CellStateTransitionThreadPool: cells is nullptr");
+            throw std::invalid_argument("CellStatePropagation: cells is nullptr");
 
-        std::unique_lock<std::mutex> lock(mutex_);
-        job_ = job;
-        cells_ = cells;
-        step_ = step;
-        running_ = count_;
-        error_ = nullptr;
-        ++generation_;
-        start_cv_.notify_all();
+        std::unique_lock<std::mutex> lock(mutex);
+        this->job = job;
+        this->cells = cells;
+        this->step = step;
+        running = count;
+        error = nullptr;
+        ++generation;
+        start_cv.notify_all();
 
-        done_cv_.wait(lock, [this] { return running_ == 0; });
-        job_ = nullptr;
-        cells_ = nullptr;
+        done_cv.wait(lock, [this] { return running == 0; });
+        this->job = nullptr;
+        this->cells = nullptr;
 
-        if (error_) {
-            std::exception_ptr e = std::exchange(error_, nullptr);
+        if (error) {
+            std::exception_ptr e = std::exchange(error, nullptr);
             lock.unlock();
             std::rethrow_exception(e);
         }
     }
 
-    void CellStatePropagationThread::work(Thread& thread)
+    void CellStatePropagation::work(CellStatePropagationThread& thread)
     {
         std::uint64_t seen = 0;
         for (;;) {
-            Job job;
-            std::vector<model::Cell*>* cells;
-            int step;
+            Job current_job;
+            std::vector<model::Cell*>* current_cells;
+            int current_step;
             {
-                std::unique_lock<std::mutex> lock(mutex_);
-                start_cv_.wait(lock, [&] { return stop_ || generation_ != seen; });
-                if (stop_)
+                std::unique_lock<std::mutex> lock(mutex);
+                start_cv.wait(lock, [&] { return stop || generation != seen; });
+                if (stop)
                     return;
-                seen = generation_;
-                job = job_;
-                cells = cells_;
-                step = step_;
+                seen = generation;
+                current_job = job;
+                current_cells = cells;
+                current_step = step;
             }
 
-            std::exception_ptr error;
+            std::exception_ptr thread_error;
             try {
-                job(thread, cells, step);
+                current_job(thread, current_cells, current_step);
             }
             catch (...) {
-                error = std::current_exception();
+                thread_error = std::current_exception();
             }
 
-            std::lock_guard<std::mutex> lock(mutex_);
-            if (error && !error_)
-                error_ = error;          // keep the first exception
-            if (--running_ == 0)
-                done_cv_.notify_one();
+            std::lock_guard<std::mutex> lock(mutex);
+            if (thread_error && !error)
+                error = thread_error;    // keep the first exception
+            if (--running == 0)
+                done_cv.notify_one();
         }
     }
 
