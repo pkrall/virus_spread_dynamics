@@ -6,33 +6,17 @@
 #include <exception>
 #include <memory>
 #include <mutex>
-#include <random>
 #include <thread>
 #include <vector>
 
-namespace model { class Cell; }
-
-namespace services
+namespace services { class RNG; }
+namespace model
 {
+    class Cell;
     // RNG: random number generator of one CellStatePropagation thread.
     // Cells receive it as RNG* in proceed()/expose(). Not thread-safe: a cell
     // may use it only during that call (the call runs on the owning thread).
-    class RNG
-    {
-    public:
-        RNG(std::uint64_t seed, std::size_t stream);
-
-        RNG(const RNG&) = delete;
-        RNG& operator=(const RNG&) = delete;
-
-        // Uniform random number in [0.0, 1.0); 53 random bits -> identical
-        // values on every platform/compiler.
-        double random01() noexcept { return static_cast<double>(engine() >> 11) * 0x1.0p-53; }
-
-    private:
-        std::mt19937_64 engine;
-    };
-
+    
     // CellStatePropagation: thread pool with a fixed number of threads that stay alive for the whole run.
     //
     // proceed(cells, step) / expose(cells, step) call cell->proceed(rng, step) /
@@ -87,4 +71,4 @@ namespace services
         std::vector<std::unique_ptr<CellStatePropagationThread>> threads;   // last: threads start after the rest
     };
 
-} // namespace services
+} // namespace model

@@ -131,7 +131,7 @@ namespace services
 		int pkt, n, prime, expt;
 		int len, lenp, k;
 
-		if (integer_to_test == nullptr)
+		if (integer_to_test == nullptr) // this option only makes sense if there is a console
 		{
 			printf("Integer to factor: ");
 
@@ -157,7 +157,7 @@ namespace services
 			WSNewPacket(lp_);
 			if (WSError(lp_)) return fail();
 		}
-
+		 
 		if (!WSTestHead(lp_, "List", &len)) return fail();
 		for (k = 1; k <= len; k++) {
 			if (WSTestHead(lp_, "List", &lenp)
@@ -174,7 +174,7 @@ namespace services
 
 		// Finish the packet so the link is ready for the next call.
 		WSNewPacket(lp_);
-
+		// we dont't test the result - if Mathematica returns a result at all, it will be correct
 		return MathematicaStatus::OK;
 	}
 

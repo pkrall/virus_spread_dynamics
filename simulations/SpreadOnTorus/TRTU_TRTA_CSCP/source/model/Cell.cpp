@@ -1,26 +1,27 @@
 #include "Cell.h"
-
 #include "Strain.h"
+#include "../services/Auxiliary.h"
+
+#include <atomic>
 
 namespace model {
 
     Cell::Cell(int x, int y) : x(x), y(y) {}
-    bool Cell::exposure(Strain* strain, step_t step) noexcept
+    bool Cell::exposure(Strain* strain) 
     {
         Strain* expected = nullptr;
 
         // only the first call can replace nullptr
         if (!std::atomic_ref<Strain*>(current_strain)
             .compare_exchange_strong(expected, strain, std::memory_order_relaxed))
-            return false;
-        last_step = step;
-        last_exposure_step = step * 2;   // only the winner writes; readers come after the join
+            return false; // only the winner causes an exposure; readers come after the join
+        last_exposure_step = last_step;
         return true;
     }
 
-    bool Cell::proceed(services::RNG* rng, step_t step) noexcept
+    bool Cell::proceed(services::RNG* rng, step_t step) 
     {
-        if (step < last_step) throw "this never happened in Cell::proceed";
+        if (step < last_step) throw std::logic_error("this never happens unless there is a program error");
         if (step > last_step)
         {
             last_step = step;
@@ -31,10 +32,9 @@ namespace model {
         }        
     }
     
-    bool Cell::expose(services::RNG* rng, step_t step) noexcept
+    bool Cell::expose(services::RNG* rng) 
     {
-        last_step = step;
-        return true;
+        return true; //TODO implement
     }
 
 

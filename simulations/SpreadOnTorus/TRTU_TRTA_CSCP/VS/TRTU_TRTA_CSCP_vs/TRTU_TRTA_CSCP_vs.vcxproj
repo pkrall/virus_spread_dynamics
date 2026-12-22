@@ -151,8 +151,9 @@
   <ItemGroup>
     <ClInclude Include="..\..\source\model\Cell.h" />
     <ClInclude Include="..\..\source\model\CellSet.h" />
+    <ClInclude Include="..\..\source\model\CellStatePropagation.h" />
     <ClInclude Include="..\..\source\model\Strain.h" />
-    <ClInclude Include="..\..\source\services\CellStatePropagation.h" />
+    <ClInclude Include="..\..\source\services\Auxiliary.h" />
     <ClInclude Include="..\..\source\services\Configuration.h" />
     <ClInclude Include="..\..\source\Services\Mathematica\MathematicaProxy.h" />
     <ClInclude Include="..\..\source\Services\Persistence\DB.h" />
@@ -168,8 +169,9 @@
   <ItemGroup>
     <ClCompile Include="..\..\source\model\Cell.cpp" />
     <ClCompile Include="..\..\source\model\CellSet.cpp" />
+    <ClCompile Include="..\..\source\model\CellStatePropagation.cpp" />
     <ClCompile Include="..\..\source\model\Strain.cpp" />
-    <ClCompile Include="..\..\source\services\CellStatePropagation.cpp" />
+    <ClCompile Include="..\..\source\services\Auxiliary.cpp" />
     <ClCompile Include="..\..\source\services\Configuration.cpp" />
     <ClCompile Include="..\..\source\Services\Mathematica\MathematicaProxy.cpp" />
     <ClCompile Include="..\..\source\Services\Persistence\DB.cpp" />

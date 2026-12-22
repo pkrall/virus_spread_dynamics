@@ -84,11 +84,14 @@
     <ClInclude Include="..\..\source\model\CellSet.h">
       <Filter>Header Files\Model</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\source\services\CellStatePropagation.h">
-      <Filter>Header Files\Services</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\source\services\Configuration.h">
       <Filter>Header Files\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\services\Auxiliary.h">
+      <Filter>Header Files\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\source\model\CellStatePropagation.h">
+      <Filter>Header Files\Model</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -122,11 +125,14 @@
     <ClCompile Include="..\..\source\model\CellSet.cpp">
       <Filter>Source Files\Model</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\source\services\CellStatePropagation.cpp">
+    <ClCompile Include="..\..\source\services\Auxiliary.cpp">
       <Filter>Source Files\Services</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\services\Configuration.cpp">
       <Filter>Source Files\Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\model\CellStatePropagation.cpp">
+      <Filter>Source Files\Model</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

@@ -2,9 +2,9 @@
 
 #include <conio.h>
 
-#include "Services/Mathematica/MathematicaProxy.h"
-#include "Services/Python/PythonProxy.h"
-#include "Services/Configuration.h"
+#include "services/Mathematica/MathematicaProxy.h"
+#include "services/Python/PythonProxy.h"
+#include "services/Configuration.h"
 
 Simulation& Simulation::getInstance() {
     // A function-local static is initialised exactly once, thread-safe (C++11).
@@ -25,7 +25,7 @@ bool Simulation::initialize(const char* db_user, const char* db_pwd, int* intege
     // verify mathematica is there
     services::MathematicaStatus mathematica_status = services::MathematicaStatus::OK;
     if ((mathematica_status = services::MathematicaProxy::init()) == services::MathematicaStatus::OK
-        && (mathematica_status = services::MathematicaProxy::instance()->test_mathematica(integer_to_factor)) == services::MathematicaStatus::OK, integer_to_factor) {
+        && (mathematica_status = services::MathematicaProxy::instance()->test_mathematica(integer_to_factor)) == services::MathematicaStatus::OK) {
         printf("mathematica works \n");
     } else {
         printf("mathematica integration fails, status=%s", mathematica_status.identify());
@@ -35,7 +35,7 @@ bool Simulation::initialize(const char* db_user, const char* db_pwd, int* intege
 
     // verify python is there
     if (!services::PythonProxy::getInstance()->test_python_integration(2, 3)) {
-        printf("python integration fails, message = %s", services::PythonProxy::getInstance()->lastMessage());
+        printf("python integration fails, message = %s", services::PythonProxy::getInstance()->lastMessage().c_str());
         char c = _getch();
         exit(-1);
     }

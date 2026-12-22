@@ -1,6 +1,5 @@
 #pragma once
 
-#include <atomic>
 #include <cstdint>
 #include <optional>
 namespace services { class RNG; }
@@ -18,17 +17,17 @@ namespace model
 
         // Record the exposure, true if previously susceptible, false if the cell
         // had already been exposed (or another thread won the race).
-        bool exposure(Strain* strain, step_t step) noexcept;
+        bool exposure(Strain* strain);
         // proceed one step in the exposed-active-immune-susceptible state chain
         // susceptible cells remain unchanged, except for recording the step
-        bool proceed(services::RNG* rng, step_t step) noexcept;
+        bool proceed(services::RNG* rng, step_t step);
         // trigger an active cell to call the exposure method of contacts
         // the cell remains unchanged, except for recording the step
         // non-active cells don't cause any exposures
-        bool expose(services::RNG* rng, step_t step) noexcept;
+        bool expose(services::RNG* rng);
         // Strain and step of the first exposure, or nullopt if not (yet) exposed.
-        // Safe to call while other threads call expose().
         std::optional<Strain*> last_exposure() const noexcept;
+        // coordinates
         const int x; const int y;
     private:
         Strain* current_strain = nullptr;   // nullptr = never exposed

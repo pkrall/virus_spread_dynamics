@@ -2,12 +2,13 @@
 
 #include <mutex>
 
-#include "Services/Persistence/DB.h"
+#include "services/Persistence/DB.h"
 
 // The environment - independent core program whic can be started from different GUIs
 // Simulation as a singleton (Meyers singleton). Access exclusively via Simulation::getInstance().
 
-class Simulation {
+class Simulation 
+{
 public:
     // Returns the single instance; it is created on first use (thread-safe since C++11).
     static Simulation& getInstance();
