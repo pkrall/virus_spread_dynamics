@@ -30,6 +30,7 @@ set(PROJECT_SOURCES
     ../../source/model/CellSet.cpp ../../source/model/CellSet.h
     ../../source/services/Auxiliary.cpp ../../source/services/Auxiliary.h
     ../../source/model/CellStatePropagation.cpp ../../source/model/CellStatePropagation.h
+    ../../source/model/Population.cpp ../../source/model/Population.h
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)

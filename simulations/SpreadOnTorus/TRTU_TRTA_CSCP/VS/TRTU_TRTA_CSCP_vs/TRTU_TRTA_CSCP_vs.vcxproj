@@ -152,6 +152,7 @@
     <ClInclude Include="..\..\source\model\Cell.h" />
     <ClInclude Include="..\..\source\model\CellSet.h" />
     <ClInclude Include="..\..\source\model\CellStatePropagation.h" />
+    <ClInclude Include="..\..\source\model\Population.h" />
     <ClInclude Include="..\..\source\model\Strain.h" />
     <ClInclude Include="..\..\source\services\Auxiliary.h" />
     <ClInclude Include="..\..\source\services\Configuration.h" />
@@ -170,6 +171,7 @@
     <ClCompile Include="..\..\source\model\Cell.cpp" />
     <ClCompile Include="..\..\source\model\CellSet.cpp" />
     <ClCompile Include="..\..\source\model\CellStatePropagation.cpp" />
+    <ClCompile Include="..\..\source\model\Population.cpp" />
     <ClCompile Include="..\..\source\model\Strain.cpp" />
     <ClCompile Include="..\..\source\services\Auxiliary.cpp" />
     <ClCompile Include="..\..\source\services\Configuration.cpp" />

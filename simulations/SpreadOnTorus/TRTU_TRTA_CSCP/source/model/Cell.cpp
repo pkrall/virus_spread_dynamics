@@ -4,7 +4,8 @@
 
 #include <atomic>
 
-namespace model {
+namespace model 
+{
 
     Cell::Cell(int x, int y) : x(x), y(y) {}
     bool Cell::exposure(Strain* strain) 

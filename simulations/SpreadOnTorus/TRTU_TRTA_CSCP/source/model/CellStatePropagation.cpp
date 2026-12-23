@@ -35,14 +35,14 @@ namespace model
                 thread.join();
         }
 
-        void proceed(std::vector<model::Cell*>* cells, int step)
+        void proceed(const std::vector<model::Cell*>* cells, int step)
         {
             RNG* rng = this;   // the base class instance handed to the cells
             for (std::size_t i = index; i < cells->size(); i += stride)
                 (*cells)[i]->proceed(rng, step);
         }
 
-        void expose(std::vector<model::Cell*>* cells, int step)
+        void expose(const std::vector<model::Cell*>* cells, int step)
         {
             RNG* rng = this;
             for (std::size_t i = index; i < cells->size(); i += stride)
@@ -79,17 +79,17 @@ namespace model
             t->join();
     }
 
-    void CellStatePropagation::proceed(std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::proceed(const std::vector<model::Cell*>* cells, int step)
     {
-        run([](CellStatePropagationThread& t, std::vector<model::Cell*>* c, int s) { t.proceed(c, s); }, cells, step);
+        run([](CellStatePropagationThread& t, const std::vector<model::Cell*>* c, int s) { t.proceed(c, s); }, cells, step);
     }
 
-    void CellStatePropagation::expose(std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::expose(const std::vector<model::Cell*>* cells, int step)
     {
-        run([](CellStatePropagationThread& t, std::vector<model::Cell*>* c, int s) { t.expose(c, s); }, cells, step);
+        run([](CellStatePropagationThread& t, const std::vector<model::Cell*>* c, int s) { t.expose(c, s); }, cells, step);
     }
 
-    void CellStatePropagation::run(Job job, std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagation::run(Job job, const std::vector<model::Cell*>* cells, int step)
     {
         if (cells == nullptr)
             throw std::invalid_argument("CellStatePropagation: cells is nullptr");
@@ -119,7 +119,7 @@ namespace model
         std::uint64_t seen = 0;
         for (;;) {
             Job current_job;
-            std::vector<model::Cell*>* current_cells;
+            const std::vector<model::Cell*>* current_cells;
             int current_step;
             {
                 std::unique_lock<std::mutex> lock(mutex);

@@ -26,17 +26,7 @@ namespace model
             : type(type), erctp(erctp) {}
 
         constexpr Type get_type() const noexcept { return type; }
-        // a function computing the numbers of exposures caused by contact with the active case 
-        // invoking the fuction in the step expose step, in an epidemiologically naive populationn
-        // the function takes strain parameters and a random variable as arguments
-        // preferred values are e.g. f~2*infectious period, k=0.001, t=0.2, which gives an average
-        // of ~0.025 for f=10. Note that the population will become supercritical if the product 
-        // of this function times expected product of cluster size and attack rate times infectious 
-        // period times population susceptibility gets >1.  
-        int expected_random_contact_transmission_successors(double r)
-        {
-            return std::max(static_cast<int>(std::floor(log(r * erctp.f  + erctp.k) / log(erctp.t))),0);
-        }
+        
     private:
         const Type type;
         const ExpectedRandomContactTransmissionParameter erctp;

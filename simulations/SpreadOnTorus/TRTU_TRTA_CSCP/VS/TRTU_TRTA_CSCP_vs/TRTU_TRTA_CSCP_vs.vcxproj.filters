@@ -93,6 +93,9 @@
     <ClInclude Include="..\..\source\model\CellStatePropagation.h">
       <Filter>Header Files\Model</Filter>
     </ClInclude>
+    <ClInclude Include="..\..\source\model\Population.h">
+      <Filter>Header Files\Model</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="TRTU_TRTA_CSCP_vs.cpp">
@@ -132,6 +135,9 @@
       <Filter>Source Files\Services</Filter>
     </ClCompile>
     <ClCompile Include="..\..\source\model\CellStatePropagation.cpp">
+      <Filter>Source Files\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\source\model\Population.cpp">
       <Filter>Source Files\Model</Filter>
     </ClCompile>
   </ItemGroup>

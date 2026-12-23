@@ -41,18 +41,18 @@ namespace model
         std::size_t size() const noexcept { return count; }
 
         // state transition of all cells
-        void proceed(std::vector<model::Cell*>* cells, int step);
+        void proceed(const std::vector<model::Cell*>* cells, int step);
 
         // exposure of all cells
-        void expose(std::vector<model::Cell*>* cells, int step);
+        void expose(const std::vector<model::Cell*>* cells, int step);
 
     private:
         class CellStatePropagationThread;   // one pool thread, is-a RNG; defined in the .cpp only
 
         // what a thread does with its share of the cells in the current call
-        using Job = void (*)(CellStatePropagationThread&, std::vector<model::Cell*>*, int);
+        using Job = void (*)(CellStatePropagationThread&, const std::vector<model::Cell*>*, int);
 
-        void run(Job job, std::vector<model::Cell*>* cells, int step);
+        void run(Job job, const std::vector<model::Cell*>* cells, int step);
         void work(CellStatePropagationThread& thread);   // thread loop
 
         const std::size_t count;
@@ -64,7 +64,7 @@ namespace model
         std::size_t                running = 0;      // threads still busy with the call
         bool                       stop = false;
         Job                        job = nullptr;
-        std::vector<model::Cell*>* cells = nullptr;
+        const std::vector<model::Cell*>* cells = nullptr;
         int                        step = 0;
         std::exception_ptr         error;            // first exception of the current call
 
