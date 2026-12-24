@@ -118,7 +118,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -137,7 +137,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -154,6 +154,7 @@
     <ClInclude Include="..\..\source\model\CellStatePropagation.h" />
     <ClInclude Include="..\..\source\model\Population.h" />
     <ClInclude Include="..\..\source\model\Strain.h" />
+    <ClInclude Include="..\..\source\model\TransmissionUnit.h" />
     <ClInclude Include="..\..\source\services\Auxiliary.h" />
     <ClInclude Include="..\..\source\services\Configuration.h" />
     <ClInclude Include="..\..\source\Services\Mathematica\MathematicaProxy.h" />
@@ -173,6 +174,7 @@
     <ClCompile Include="..\..\source\model\CellStatePropagation.cpp" />
     <ClCompile Include="..\..\source\model\Population.cpp" />
     <ClCompile Include="..\..\source\model\Strain.cpp" />
+    <ClCompile Include="..\..\source\model\TransmissionUnit.cpp" />
     <ClCompile Include="..\..\source\services\Auxiliary.cpp" />
     <ClCompile Include="..\..\source\services\Configuration.cpp" />
     <ClCompile Include="..\..\source\Services\Mathematica\MathematicaProxy.cpp" />

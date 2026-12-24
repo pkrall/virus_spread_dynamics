@@ -1,9 +1,10 @@
 #include "Population.h"
+#include "../services/Configuration.h"
+#include "Cell.h"
 
 #include <stdexcept>
-
-#include "Cell.h"
-#include "../services/Configuration.h"
+#include <utility>
+#include <ranges>
 
 namespace model
 {
@@ -39,46 +40,31 @@ namespace model
 
 	} // namespace
 
-	// cell storage
-	CellStorage::CellStorage(int width, int height)
-		: owned_cells(make_cells(width, height))
-	{}
-
-	CellStorage::~CellStorage() = default;
-
-	// subpopulations
-	SubPopulation::SubPopulation(const services::GroupConfiguration& group_configuration, const std::vector<Cell*>& selection)
-		: std::vector<Cell*>(selection)
-		, group_configuration(group_configuration)
-	{}
-
-	SubPopulation::~SubPopulation() = default;
-
 	// the complete population
-	CompletePopulation::CompletePopulation(const services::GroupConfiguration& group_configuration, int width, int height)
-		: CellStorage(width, height)                                   // 1st: creates and owns the cells
-		, SubPopulation(group_configuration, raw_pointers(owned_cells)) // 2nd: the cells exist already
-		, width(width)
-		, height(height)
+	Population::Population(const services::Configuration& configuration)
+		: std::vector<std::unique_ptr<Cell>>(make_cells(configuration.population_width, configuration.population_height))
+		, std::map<services::TransmissionUnitConfiguration::KIND, std::vector<TransmissionUnit*>>{}
+		, width(configuration.population_width)
+		, height(configuration.population_height)
+		
 	{
+		// build the transmission units map
+		using KIND = services::TransmissionUnitConfiguration::KIND;
+		constexpr auto all_kinds =
+			std::views::iota(0, std::to_underlying(KIND::UNDEFINED))
+			| std::views::transform([](auto k) { return static_cast<KIND>(k); });
+		// std::map<int, int> m; m.
+		for (KIND kind : all_kinds) { std::map<KIND, std::vector<TransmissionUnit*>>::emplace(kind, std::vector<TransmissionUnit*>{}); }
 		// build subpopulations. by now, we will just partition the torus into adjacent disjoint groups (with size-1 groups allowed)
 		// as we will simulate the superposition of in-group and random exposure, and positions of groups don't matter in this
-		// simple setting. this may be replaced by something more sophisticated later
-		for (const auto& [group_characteristics, number_of_groups] : services::Configuration::get_instance().group_configurations)
-		{
-			for (int i = 0; i < number_of_groups; i++)
-			{
-				(void)group_characteristics; // TODO
-			}
-		}
+		// simple setting. this may be replaced by something more sophisticate
 	}
 
-	CompletePopulation::~CompletePopulation() = default;
+	Population::~Population() = default;
 
-	Cell* CompletePopulation::cell_at(int x, int y) const noexcept
+	Cell* Population::cell_at(int x, int y) const noexcept
 	{
-		return get_cells()[static_cast<std::size_t>(wrap(y, height)) * static_cast<std::size_t>(width)
-		                   + static_cast<std::size_t>(wrap(x, width))];
+		return (*this)[static_cast<std::size_t>(wrap(y, height)) * static_cast<std::size_t>(width)
+			+ static_cast<std::size_t>(wrap(x, width))].get();
 	}
-
 } // namespace model

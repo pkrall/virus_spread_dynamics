@@ -8,19 +8,19 @@
 namespace services
 {
     // group (subpopulation) characteristics
-    struct GroupConfiguration
+    struct TransmissionUnitConfiguration
     {
-        enum class KIND { ALL, BLOCK, WEB };   // the order of the enumerators defines the order
+        enum class KIND { OVERLAY, BLOCK, WEB, UNDEFINED};   // the order of the enumerators defines the order
 
         // declaration order = comparison order
-        KIND   kind = KIND::ALL;
+        KIND   kind = KIND::UNDEFINED;
         int    size = 0;
         int    contact_iterations = 0;
         double turnover_rate = 0.0;
         double transmission_probability = 0.0;
 
-        friend bool operator==(const GroupConfiguration&, const GroupConfiguration&) = default;
-        friend auto operator<=>(const GroupConfiguration&, const GroupConfiguration&) = default;
+        friend bool operator==(const TransmissionUnitConfiguration&, const TransmissionUnitConfiguration&) = default;
+        friend auto operator<=>(const TransmissionUnitConfiguration&, const TransmissionUnitConfiguration&) = default;
     };
     // Configuration  (Meyers-Singleton).
     class Configuration 
@@ -53,11 +53,14 @@ namespace services
         const std::string PG_PASSWORD = "PG_PASSWORD";
         const std::string PG_SSLMODE = "PG_SSLMODE";                  // disable, prefer, require, verify-full ...
         const std::string PG_CONNECT_TIMEOUT = "PG_CONNECT_TIMEOUT";
-        const std::map<GroupConfiguration, int> group_configurations;
+        // population and transmission group parameters
+        int population_width = 0;
+        int population_height = 0;
+        std::map<TransmissionUnitConfiguration, int> transmission_unit_configurations;
     private:
         Configuration();                     // only getInstance()
         ~Configuration();
-
+        // 
         mutable std::mutex mutex_;           // thread safety
         std::map<std::string, std::string> settings_;
     };

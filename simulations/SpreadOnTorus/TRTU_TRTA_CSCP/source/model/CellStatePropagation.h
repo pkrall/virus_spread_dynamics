@@ -28,24 +28,17 @@ namespace model
     //  - *cells must not change while a call is running; between calls it may;
     //  - an exception thrown on a thread is rethrown by proceed()/expose();
     //  - call proceed()/expose() from one thread only (e.g. the simulation loop).
-    class CellStatePropagation
+    class CellStatePropagationEngine 
     {
-    public:
-        explicit CellStatePropagation(std::size_t threads = std::thread::hardware_concurrency(),
+    protected:
+        explicit CellStatePropagationEngine(std::size_t threads = std::thread::hardware_concurrency(),
                                       std::uint64_t seed = 0);
-        ~CellStatePropagation();
+        ~CellStatePropagationEngine();
 
-        CellStatePropagation(const CellStatePropagation&) = delete;
-        CellStatePropagation& operator=(const CellStatePropagation&) = delete;
-
-        std::size_t size() const noexcept { return count; }
-
-        // state transition of all cells
-        void proceed(const std::vector<model::Cell*>* cells, int step);
-
-        // exposure of all cells
-        void expose(const std::vector<model::Cell*>* cells, int step);
-
+        CellStatePropagationEngine(const CellStatePropagationEngine&) = delete;
+        CellStatePropagationEngine& operator=(const CellStatePropagationEngine&) = delete;
+        void do_proceed(const std::vector<model::Cell*>* cells, int step);
+        
     private:
         class CellStatePropagationThread;   // one pool thread, is-a RNG; defined in the .cpp only
 
@@ -54,7 +47,11 @@ namespace model
 
         void run(Job job, const std::vector<model::Cell*>* cells, int step);
         void work(CellStatePropagationThread& thread);   // thread loop
-
+    public:
+        // exposure of all cells
+        void expose(const std::vector<model::Cell*>* cells);
+        std::size_t size() const noexcept { return count; }
+    private:
         const std::size_t count;
 
         std::mutex                 mutex;
@@ -69,6 +66,17 @@ namespace model
         std::exception_ptr         error;            // first exception of the current call
 
         std::vector<std::unique_ptr<CellStatePropagationThread>> threads;   // last: threads start after the rest
+    };
+    class CellStatePropagation : public CellStatePropagationEngine
+    {
+    public:
+        explicit CellStatePropagation(std::size_t threads = std::thread::hardware_concurrency(),
+            std::uint64_t seed = 0);
+        ~CellStatePropagation() = default;
+    private:
+        friend class Population;
+        // state transition of all cells
+        void proceed(const std::vector<model::Cell*>* cells, int step);
     };
 
 } // namespace model

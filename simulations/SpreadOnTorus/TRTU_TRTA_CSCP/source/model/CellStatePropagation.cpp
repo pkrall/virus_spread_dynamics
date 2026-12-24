@@ -16,14 +16,14 @@ namespace model
     // Each thread propagates either exposure or state transition to its share
     // of the cells. Different threads handle disjoint sets of cells.
     // -----------------------------------------------------------------------
-    class CellStatePropagation::CellStatePropagationThread : public services::RNG
+    class CellStatePropagationEngine::CellStatePropagationThread : public services::RNG
     {
     public:
-        CellStatePropagationThread(CellStatePropagation& pool, std::size_t index, std::size_t stride, std::uint64_t seed)
+        CellStatePropagationThread(CellStatePropagationEngine& pool, std::size_t index, std::size_t stride, std::uint64_t seed)
             : RNG(seed, index)
             , index(index)
             , stride(stride)
-            , thread(&CellStatePropagation::work, &pool, std::ref(*this))
+            , thread(&CellStatePropagationEngine::work, &pool, std::ref(*this))
         {}
 
         CellStatePropagationThread(const CellStatePropagationThread&) = delete;
@@ -61,6 +61,10 @@ namespace model
     // to propagate exposure or proceeding in time through Cell sets
     // -----------------------------------------------------------------------
     CellStatePropagation::CellStatePropagation(std::size_t pool_size, std::uint64_t seed)
+        : CellStatePropagationEngine(pool_size,seed) {}
+
+
+    CellStatePropagationEngine::CellStatePropagationEngine(std::size_t pool_size, std::uint64_t seed)
         : count(std::max<std::size_t>(pool_size, 1))   // hardware_concurrency() may return 0
     {
         threads.reserve(count);
@@ -68,7 +72,7 @@ namespace model
             threads.push_back(std::make_unique<CellStatePropagationThread>(*this, k, count, seed));
     }
 
-    CellStatePropagation::~CellStatePropagation()
+    CellStatePropagationEngine::~CellStatePropagationEngine()
     {
         {
             std::lock_guard<std::mutex> lock(mutex);
@@ -78,18 +82,21 @@ namespace model
         for (auto& t : threads)
             t->join();
     }
-
     void CellStatePropagation::proceed(const std::vector<model::Cell*>* cells, int step)
+    {
+        do_proceed(cells, step);
+    }
+    void CellStatePropagationEngine::do_proceed(const std::vector<model::Cell*>* cells, int step)
     {
         run([](CellStatePropagationThread& t, const std::vector<model::Cell*>* c, int s) { t.proceed(c, s); }, cells, step);
     }
 
-    void CellStatePropagation::expose(const std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagationEngine::expose(const std::vector<model::Cell*>* cells)
     {
         run([](CellStatePropagationThread& t, const std::vector<model::Cell*>* c, int s) { t.expose(c, s); }, cells, step);
     }
 
-    void CellStatePropagation::run(Job job, const std::vector<model::Cell*>* cells, int step)
+    void CellStatePropagationEngine::run(Job job, const std::vector<model::Cell*>* cells, int step)
     {
         if (cells == nullptr)
             throw std::invalid_argument("CellStatePropagation: cells is nullptr");
@@ -114,7 +121,7 @@ namespace model
         }
     }
 
-    void CellStatePropagation::work(CellStatePropagationThread& thread)
+    void CellStatePropagationEngine::work(CellStatePropagationThread& thread)
     {
         std::uint64_t seen = 0;
         for (;;) {
